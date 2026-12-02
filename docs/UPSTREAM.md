@@ -5,3 +5,5 @@ Selected foundational methods come from [Matt Pocock's skills](https://github.co
 See the [fixed upstream comparison](https://github.com/mattpocock/skills/compare/49dd158d1076134a641b33efb035946536778336...4ae2317ddb22b046e26455e4f9c9b3aaaf62212d) and the [public source record](../provenance/upstream.json). This edition adapts the methods, adds engineering workflows and uses synthetic examples; it does not republish an unmodified upstream package.
 
 上游材料保留 [MIT 原文及署名](../third_party/mattpocock/LICENSE.txt)。神机百炼的自有和改写内容采用 [AGPL-3.0-only](../LICENSE)。
+
+The work-goal method is original to skill-forge and uses AGPL-3.0-only. 工作目标设计为神机百炼项目原创，采用 AGPL-3.0-only。

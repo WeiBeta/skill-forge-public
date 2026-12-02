@@ -25,9 +25,12 @@ MAX_ARCHIVE = MAX_TOTAL + 1024**2
 LICENSE = "AGPL-3.0-only"
 CORE_SKILLS = (
     "code-review", "diagnosing-bugs", "domain-modeling", "writing-for-agents", "work-dispatch",
-    "agent-recovery", "ledger-reconcile", "feedback", "pm-management",
+    "agent-recovery", "ledger-reconcile", "feedback", "pm-management", "work-goal",
 )
-LEGACY_CORE_COUNTS = {"0.2.1": 5, "0.3.0": 5, "0.3.1": 7, "0.3.2": 7, "0.3.3": 8}
+LEGACY_CORE_COUNTS = {
+    "0.2.1": 5, "0.3.0": 5, "0.3.1": 7, "0.3.2": 7, "0.3.3": 8,
+    "0.3.4": 9, "0.3.5": 9, "0.4.0": 9,
+}
 REQUIRED = {
     "README.md", "README.zh-CN.md", "assets/hero.png", "release.json", "LICENSE",
     "third_party/mattpocock/LICENSE.txt", "scripts/public_package.py",
@@ -338,11 +341,11 @@ def main():
         else:
             candidate = local_path(args.candidate)
             if candidate.is_dir():
-                manifest = verify_files(read_tree(candidate, ignore_git=True))
+                manifest = verify_files(read_tree(candidate, ignore_git=True), allow_legacy=True)
                 zip_hash = None
             else:
                 data = read_file(candidate, MAX_ARCHIVE)
-                manifest, zip_hash = read_archive(data), digest(data)
+                manifest, zip_hash = read_archive(data, allow_legacy=True), digest(data)
             if args.tree_sha256 is not None and args.tree_sha256 != manifest["tree_sha256"]:
                 raise ValueError("Public tree SHA-256 does not match the expected digest")
             if args.zip_sha256 is not None and args.zip_sha256 != zip_hash:

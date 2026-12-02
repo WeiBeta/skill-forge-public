@@ -18,7 +18,7 @@
 
 两个 Agent 并行改代码，彼此踩进同一片文件；或者上一轮交接只留下一句“改完了，测试通过”，既没写动了哪几个文件、跑了哪组用例，也没写哪些路径没测，最后你只能翻聊天记录和零散 diff 拼现场。
 
-神机百炼把多人并行协作里最容易出岔子的环节，整理成了可裁剪的工程总纲、九项按需加载的技能和适配参考。它不是后台调度器，也不是必须全套接入的框架——小项目从一份总纲和一张工单起步，确实需要并行时再逐项加上角色。
+神机百炼把多人并行协作里最容易出岔子的环节，整理成了可裁剪的工程总纲、十项按需加载的技能和适配参考。它不是后台调度器，也不是必须全套接入的框架——小项目从一份总纲和一张工单起步，确实需要并行时再逐项加上角色。
 
 ## 这套方法给了你什么
 
@@ -29,9 +29,9 @@
 | 交接只剩一句“做完了” | 固定输入、验收条件、实质回执，以及如实保留 `Unknown` / `NotRun` |
 | 改完不敢回退、担心静默覆盖 | `before` / `candidate` / `after` 记录、漂移检查与按差额回退流程 |
 
-### 九项可按需选用的技能
+### 十项可按需选用的技能
 
-每项技能都在 `skills/` 下独立成目录，附带按需阅读的参考资料，按项目需要挑选用即可：
+按项目需要选用 `skills/` 下的技能，并保留其引用的参考资料。
 
 | 技能 | 解决的事 |
 | --- | --- |
@@ -39,9 +39,10 @@
 | [`forge-code-review`](skills/forge-code-review/SKILL.md) | 代码审查：从规格与质量证据两轴审查冻结候选和差异 |
 | [`forge-diagnosing-bugs`](skills/forge-diagnosing-bugs/SKILL.md) | 故障诊断：按原始证据分层定位故障，避免盲目重放副作用 |
 | [`forge-domain-modeling`](skills/forge-domain-modeling/SKILL.md) | 领域建模：澄清工程术语、状态与权限边界歧义 |
+| [`forge-work-goal`](skills/forge-work-goal/SKILL.md) | 工作目标设计：从最近 24 小时的已核交付估量阶段目标，约定验收依据，达标后交回用户 |
 | [`forge-pm-management`](skills/forge-pm-management/SKILL.md) | PM 初始化：按实际执行通道初始化 PM 并固定接收合同 |
 | [`forge-work-dispatch`](skills/forge-work-dispatch/SKILL.md) | 派工与回收：按真实依赖冻结工单、路由派发并回收实质回执 |
-| [`forge-agent-recovery`](skills/forge-agent-recovery/SKILL.md) | 代理恢复：针对原生代理模型服务层瞬态 429/502，向原实例最多有界续接 3 次 |
+| [`forge-agent-recovery`](skills/forge-agent-recovery/SKILL.md) | 原生模型服务返回瞬时 429、502 或技能指定的容量提示时，在原实例续接。三类触发共用同一工单最多 3 次的上限。 |
 | [`forge-ledger-reconcile`](skills/forge-ledger-reconcile/SKILL.md) | 台账校对：在阶段核对或证据冲突时，按任务证据链修正台账 |
 | [`forge-feedback`](skills/forge-feedback/SKILL.md) | 经验集中交付：平时本地积累工程经验，按固定截点异步集中交付 |
 
@@ -94,7 +95,7 @@ cd skill-forge-public
 | 路径 | 内容 |
 | --- | --- |
 | [`templates/project/`](templates/project/AGENTS.md) | 项目总纲范本、角色细则、管理协议与空白台账模板 |
-| [`skills/`](skills/forge-work-dispatch/SKILL.md) | 九项工程技能及按需阅读的 `references/` |
+| [`skills/`](skills/forge-work-dispatch/SKILL.md) | 十项工程技能及配套参考资料 |
 | [`examples/`](examples/task.md) | 可逆小任务的合成工单样例 |
 | [`adapters/`](adapters/codex-native/README.md) | 原生 Codex 主路线与可选 OpenCodex 参考 |
 | [`docs/`](docs/QUICKSTART.md) | 快速开始、架构、运行合同、权限、验收、恢复与上游来源 |

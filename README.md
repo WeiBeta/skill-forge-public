@@ -18,7 +18,7 @@
 
 Two coding agents edit the same area in parallel and step on each other's changes. Or a handoff comes back as "done, tests pass"—without saying which files moved, which inputs ran, or what stayed untested—so you end up digging through chat logs and stray diffs to reconstruct the state.
 
-`skill-forge-public` addresses that failure mode with plain-text engineering rules, nine focused skills, and adapter references. It is not a background scheduler or an orchestration daemon. Start with a short charter and one bounded task; add roles only when parallel work justifies the coordination cost.
+`skill-forge-public` addresses that failure mode with plain-text engineering rules, ten focused skills, and adapter references. It is not a background scheduler or an orchestration daemon. Start with a short charter and one bounded task; add roles only when parallel work justifies the coordination cost.
 
 ## What you get
 
@@ -29,9 +29,9 @@ Two coding agents edit the same area in parallel and step on each other's change
 | Vague "done" handoffs | Fixed inputs, acceptance criteria, substantive receipts, and explicit `Unknown` / `NotRun` states |
 | Risky updates and silent overwrites | `before` / `candidate` / `after` records, drift checks, and diff-scoped recovery steps |
 
-### Nine reusable skills
+### Ten reusable skills
 
-Install only the skills your project uses; each lives under `skills/` with its own references:
+Choose the skills your project uses and keep any references they link to.
 
 | Skill | Focus |
 | --- | --- |
@@ -39,9 +39,10 @@ Install only the skills your project uses; each lives under `skills/` with its o
 | [`forge-code-review`](skills/forge-code-review/SKILL.md) | Spec-and-evidence review of frozen candidates and diffs |
 | [`forge-diagnosing-bugs`](skills/forge-diagnosing-bugs/SKILL.md) | Layer-by-layer fault isolation from raw evidence |
 | [`forge-domain-modeling`](skills/forge-domain-modeling/SKILL.md) | Clarifying ambiguous terms, states, and authority boundaries |
+| [`forge-work-goal`](skills/forge-work-goal/SKILL.md) | Estimating a milestone from the past 24 hours of verified delivery, defining acceptance and handing the result back to the user |
 | [`forge-pm-management`](skills/forge-pm-management/SKILL.md) | Initializing a PM and binding its actual receiving channel |
 | [`forge-work-dispatch`](skills/forge-work-dispatch/SKILL.md) | Freezing work orders, routing tasks, and collecting receipts |
-| [`forge-agent-recovery`](skills/forge-agent-recovery/SKILL.md) | Bounded continuation (up to 3 attempts) on native agent transient 429/502 errors |
+| [`forge-agent-recovery`](skills/forge-agent-recovery/SKILL.md) | Resume the same native agent after a transient 429, 502, or the specified model-capacity message. All three share the work order’s limit of up to 3 attempts. |
 | [`forge-ledger-reconcile`](skills/forge-ledger-reconcile/SKILL.md) | Reconciling project tracking entries against verified task evidence |
 | [`forge-feedback`](skills/forge-feedback/SKILL.md) | Accumulating local project lessons and delivering batched updates at a fixed cut-off |
 
@@ -94,7 +95,7 @@ The package verifier checks the files you received. On your own host, verify tha
 | Path | Contents |
 | --- | --- |
 | [`templates/project/`](templates/project/AGENTS.md) | Project charter template, role guides, management protocol, and empty ledgers |
-| [`skills/`](skills/forge-work-dispatch/SKILL.md) | Nine engineering skills and their on-demand `references/` |
+| [`skills/`](skills/forge-work-dispatch/SKILL.md) | Ten engineering skills and their supporting references |
 | [`examples/`](examples/task.md) | Synthetic work-order example for a small, reversible task |
 | [`adapters/`](adapters/codex-native/README.md) | Codex-native route and optional OpenCodex reference |
 | [`docs/`](docs/QUICKSTART.md) | Quickstart, architecture, runtime contract, permissions, validation, recovery, and upstream notes |
