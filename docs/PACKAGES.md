@@ -14,9 +14,9 @@ For an original Release ZIP, optionally pass `--zip-sha256` or `--tree-sha256` w
 
 The release identity is product version plus public revision. The bundle contains one public source tree, its public manifest, AGPL and upstream MIT text, and no customer payload. The standalone tool verifies bytes; it does not deploy files, change host settings, or certify skill behavior.
 
-The 0.5.0-r1 bundle includes ten core skills. The standalone verifier also recognizes the nine-skill inventories of 0.3.4, 0.3.5 and 0.4.0. For a historical rebuild, use the tool shipped with that release.
+This bundle includes ten core skills. Its [release metadata](../release.json) gives the product version and public revision. The standalone verifier checks the ten-skill inventory of 0.5.0 and the nine-skill inventories of 0.3.4, 0.3.5 and 0.4.0. For a historical rebuild, use the tool shipped with that release.
 
-0.5.0-r1 的公共源码包收录十项核心技能。独立验证工具也按原九项清单核验 0.3.4、0.3.5 和 0.4.0。重建历史包时使用该版随附的工具。
+本公共源码包收录十项核心技能。产品版本和公版修订号见[发行元数据](../release.json)。独立验证工具按十项清单核验 0.5.0，按九项清单核验 0.3.4、0.3.5 和 0.4.0。重建历史包时使用该版随附的工具。
 
 For a full installation, include the `pm-management` and `work-dispatch` skill directories with their references and keep their relative links valid. Use pointers to the adopting project's own governance. Preserve valid local customizations. For an incremental installation, verify the agreed files and links. A project with an established PM initialization and reception contract may point dispatch to that contract through its local reference. Client membership is selected for each rollout. The optional [model-selection note](WORK-DISPATCH-MODELS.md) remains separate from skill instructions.
 

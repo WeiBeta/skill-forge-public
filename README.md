@@ -82,9 +82,11 @@ The [quickstart](docs/QUICKSTART.md) walks through setup. The [sample work order
 
 ## Two routes and PM selection
 
+Use your project's routing table to match model capability to the task and identify who can decide whether to escalate. See the [model-selection guide](docs/WORK-DISPATCH-MODELS.md).
+
 - **Native Codex.** The [native adapter](adapters/codex-native/README.md) shows how to check which tools and configuration fields your installation supports.
 - **Third-party models.** The [optional OpenCodex reference](adapters/opencodex/README.md) explains how to validate a routing layer. Its example wait settings apply to the versions listed there.
-- **Collecting results.** A native GPT parent receives events or waits in an active turn. A third-party PM without reliable events checks a known child at bounded intervals. A Bridge PM pulls the result from the instance that dispatched the task and checks for pauses between waits. See the [routing table](docs/WORK-DISPATCH-MODELS.md) and [Bridge receiving guide](skills/forge-pm-management/references/bridge-receive.md).
+- **Collecting results.** A native GPT parent receives events or waits in an active turn. A third-party PM without reliable events checks a known child at bounded intervals. A Bridge PM pulls the result from the instance that dispatched the task and checks for pauses between waits. See the [Bridge receiving guide](skills/forge-pm-management/references/bridge-receive.md).
 
 ## What to check locally
 

@@ -1,8 +1,8 @@
 # Task routing and three PM roles / 派工与三类 PM
 
-Choose an executor by the work, then bind the actual model or execution mode available in the project. Keep the route table outside the skills. Trim optional channels at installation and apply route changes to new work or an explicitly resumed order. In routine mode, use xhigh whenever assigning Sol 6.2 or Astra 6.2 for execution or review.
+Choose an executor by the work, then bind the actual model or execution mode available in the project. A role defines responsibilities and channels within its authorization. Use the project's current routing table to assess the model's suitability for implementation, review or escalation. Keep that table outside the skills. Trim optional channels at installation and apply route changes to new work or an explicitly resumed order. In routine mode, use xhigh whenever assigning Sol 6.2 or Astra 6.2 for execution or review.
 
-按任务选择执行者，在项目内绑定实际可用的模型、模式和参数。路由表独立于技能。初装只启用所需通道，新工单及明确续接采用新路由。常规派工选用 Sol 6.2 或 Astra 6.2 时，执行与独审均固定用 xhigh。
+按任务选择执行者，在项目内绑定实际可用的模型、模式和参数。岗位依授权确定职责与通道。执行、审查和升级均按项目现行选型表判断模型是否胜任任务。选型表独立于技能。初装只启用所需通道，新工单及明确续接采用新路由。常规派工选用 Sol 6.2 或 Astra 6.2 时，执行与独审均固定用 xhigh。
 
 | Work / 工作 | Example route / 选型示例 | Evidence / 核验 |
 | --- | --- | --- |
@@ -30,6 +30,10 @@ If the project owner enables rush mode, keep only basic tasks suited to DS on DS
 | Native GPT subagents | Terra 6.1 low | Direct parent receives supported events or waits in an active turn / 直接父会话在有效回合内接事件或等待 |
 | Third-party subagents | DS 4.1 Flash high | Without reliable events, use bounded, low-frequency waits for known children / 无可靠事件时对已知子任务低频有界接收 |
 | Agent Bridge | DS 4.1 Flash high | Pull known tasks for one bounded window per call. Process pause or new work before the next window / 每次拉取一个有界窗口，先处理暂停或插单再续收 |
+
+When an issue exceeds routine handling, report it to whoever has explicit authority to assign work. That person decides whether to escalate or reassign the task using the project's current routing table.
+
+值守遇到超出常规处置范围的问题，报给明确获授权派工的人，由其按项目现行选型表决定是否升级或改派。
 
 For an orchestrator, select the exact ID from the installed CLI catalog. Start a fresh session and omit a separate effort field when the CLI does not support one. Record a bridge validation failure separately from a worker rejection; neither establishes the service’s effective effort.
 

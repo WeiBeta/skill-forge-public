@@ -82,9 +82,11 @@ cd skill-forge-public
 
 ## 两条适配路线与 PM 选型
 
+按项目选型表匹配任务与模型能力，并确认谁有权决定升级派工。详见[派工选型说明](docs/WORK-DISPATCH-MODELS.md)。
+
 - **原生 Codex。** 从[原生适配说明](adapters/codex-native/README.md)开始，核对本机版本支持的工具与配置字段。
 - **第三方模型。** 需要额外的模型路由层时，参考 [OpenCodex 适配说明](adapters/opencodex/README.md)做本地验证。等待设置示例有明确的适用版本。
-- **派出去的活怎么收回来。** 原生 GPT 的直接父会话在活动回合内接事件或等待。第三方 PM 缺少可靠事件时，按约定间隔查询已知子任务。Bridge PM 从派出任务的实例拉取结果，每个等待窗口结束后先看有没有暂停指令。详见[派工选型表](docs/WORK-DISPATCH-MODELS.md)和 [Bridge 收件说明](skills/forge-pm-management/references/bridge-receive.md)。
+- **派出去的活怎么收回来。** 原生 GPT 的直接父会话在活动回合内接事件或等待。第三方 PM 缺少可靠事件时，按约定间隔查询已知子任务。Bridge PM 从派出任务的实例拉取结果，每个等待窗口结束后先看有没有暂停指令。详见 [Bridge 收件说明](skills/forge-pm-management/references/bridge-receive.md)。
 
 ## 哪些事情要在本机验证
 
