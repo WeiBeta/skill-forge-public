@@ -3,7 +3,7 @@ name: forge-work-goal
 description: "项目主控设计或接续阶段目标时，用最近 24 小时的已核交付估量 3–5 人天的可验收结果，按实质回执推进，达标后交回用户。"
 license: AGPL-3.0-only
 metadata:
-  version: "0.5.1"
+  version: "0.5.2"
 ---
 
 # 工作目标设计

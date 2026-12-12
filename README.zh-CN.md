@@ -59,7 +59,7 @@ flowchart LR
     H --> C
 ```
 
-- **工程主控**：定范围、做取舍、核收结果，并单写权威台账。
+- **工程主控**：定范围、做取舍、核收结果，并单写权威台账。开工先委派可独立验收的工作，核收时发现新实施或补验即交回执行侧。
 - **项目经理（PM，按需启用）**：先用 [`forge-pm-management`](skills/forge-pm-management/SKILL.md) 绑定真实接收通道，再用 [`forge-work-dispatch`](skills/forge-work-dispatch/SKILL.md) 派工和回收；启用 PM 时，两个技能目录及各自 `references/` 需一并保留。
 - **执行 Agent**：在允许写入路径内交付完整工作包（实现、针对性自测与证据）。
 - **独立审查 Agent**：只在风险或项目合同需要时启用，由未参与实现的一方在干净上下文中核查。

@@ -7,3 +7,7 @@ See the [fixed upstream comparison](https://github.com/mattpocock/skills/compare
 上游材料保留 [MIT 原文及署名](../third_party/mattpocock/LICENSE.txt)。神机百炼的自有和改写内容采用 [AGPL-3.0-only](../LICENSE)。
 
 The work-goal method is original to skill-forge and uses AGPL-3.0-only. 工作目标设计为神机百炼项目原创，采用 AGPL-3.0-only。
+
+For 0.5.2 we kept the existing attribution pins and reviewed a newer upstream range. The review skill adapts one check from the upstream TDD guidance. Use an independent dependency contract or a recorded interaction to verify how a test double behaves. The review introduced no new upstream runtime dependency.
+
+0.5.2 保留原归属固定值，核对了新的上游差额。审查技能改写了上游 TDD 中的一项检查，用独立依赖合同或实际交互记录核验测试替身的行为。本轮未新增上游运行依赖。

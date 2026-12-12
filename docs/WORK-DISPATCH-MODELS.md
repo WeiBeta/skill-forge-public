@@ -1,17 +1,26 @@
 # Task routing and three PM roles / 派工与三类 PM
 
-Choose an executor by the work, then bind the actual model or execution mode available in the project. A role defines responsibilities and channels within its authorization. Use the project's current routing table to assess the model's suitability for implementation, review or escalation. Keep that table outside the skills. Trim optional channels at installation and apply route changes to new work or an explicitly resumed order. In routine mode, use xhigh whenever assigning Sol 6.2 or Astra 6.2 for execution or review.
+Choose an executor by the work, then bind the actual model or execution mode available in the project. A role defines responsibilities and channels within its authorization. Use the project's current routing table to assess the model's suitability for implementation, review or escalation. Keep that table outside the skills. Trim optional channels at installation. Apply route changes to new work or explicitly resumed business work. Active orders and service recovery follow their frozen terms. For routine execution and independent review, use xhigh for Sol 6.2 and high for Astra 6.3.
 
-按任务选择执行者，在项目内绑定实际可用的模型、模式和参数。岗位依授权确定职责与通道。执行、审查和升级均按项目现行选型表判断模型是否胜任任务。选型表独立于技能。初装只启用所需通道，新工单及明确续接采用新路由。常规派工选用 Sol 6.2 或 Astra 6.2 时，执行与独审均固定用 xhigh。
+按任务选择执行者，在项目内绑定实际可用的模型、模式和参数。岗位依授权确定职责与通道。执行、审查和升级均按项目现行选型表判断模型是否胜任任务。选型表独立于技能。初装只启用所需通道，新工单及明确业务续接采用新路由。在途和服务恢复沿原合同。常规执行与独审中，Sol 6.2 用 xhigh，Astra 6.3 用 high。
+
+For new work, business resumption, reassignment, independent review and re-verification, choose the route from the remaining decisions and available evidence before considering instance reuse. A diagnosed fix or a recheck against an established counterexample uses the routine route suited to the remaining work. Cross-system scope, task tier, prior routing and instance identity are insufficient on their own to justify escalation.
+
+常规新派、业务续接、转派、独审及复验按剩余判断和已有证据分别选型，再考虑复用实例。已定位修复或照既定反例复验按剩余工作走常规。跨系统、任务等级、历史路由及实例身份均不自动升档。
+
+When using the heavy route under routine routing, the controller records one line naming the coupled states or hard-to-split algorithm, the consequence of a wrong decision, and why the routine route falls short. The controller reselects when the rationale fails. If a project requires this line, the PM checks its presence, stops the affected order if it is missing and reports once to the controller. The controller assesses the rationale and decides reassignment.
+
+常规选重型路线时，主控用一行写明需联动判断的状态或难拆算法、误判后果及常规路线为何不足。理由不成立时主控重选。项目若要求此行，PM 只核有无，缺行停本单并报主控一次。理由评估及改派由主控裁决。
 
 | Work / 工作 | Example route / 选型示例 | Evidence / 核验 |
 | --- | --- | --- |
 | Repeatable checks / 固定核验 | Script, or Terra 6.1 low / 脚本，必要时用轻量代理 | Fixed input and output / 比对输入与输出 |
 | Governance and skill changes / 工程约束与技能修订 | Engineering specialist / 工程执行者 | Verify the changed behavior; keep lightweight workers on bounded tasks / 按变化的行为核验，轻量执行者承担边界清晰的小任务 |
 | Small bounded feature / 规格明确的小功能 | DS 4.1 Flash max | Contract tests / 契约测试 |
-| Implementation and repair / 常规实现与修复 | Sol 6.2 xhigh for backend work. For cross-module simplification with clear interfaces and tests, a senior single model is also a fit / 后端常规用 Sol 6.2 xhigh，有接口和回归用例的跨模块精简可交重型单模型 | Check the affected behavior / 核受影响行为 |
-| Coupled backend systems / 复杂后端 | Astra 6.2 xhigh | One independent senior reviewer / 一位高难度独审 |
+| Implementation and repair / 常规实现与修复 | Sol 6.2 xhigh for backend work. For cross-module simplification with clear interfaces and tests, a single model suited to structural simplification is also a fit / 后端常规用 Sol 6.2 xhigh，有接口和回归用例的跨模块精简可交擅长结构精简的单模型 | Check the affected behavior / 核受影响行为 |
+| Coupled state and recovery, or a hard-to-split algorithm / 联动状态与失败恢复，或难拆算法 | Astra 6.3 high when the heavy-route threshold is met / 满足重型路线门槛时选 Astra 6.3 high | Check state transitions and failure recovery / 核状态转换与失败恢复 |
 | Diagnosis and focused review / 诊断与聚焦独审 | A coding specialist for routine review. Use a senior Gemini single model for system-wide diagnosis, architecture simplification and high-impact review / 常规审查交编码专长模型，全局诊断、架构精简与重点独审可交 Gemini 重型单模型 | Ground findings in code, specifications or tests / 按源码、规格或测试核实发现 |
+| Engineering review of a Gemini implementation / Gemini 实现后的工程独审 | Where formal engineering review is required, default to Sol 6.2 xhigh. Use Astra 6.3 high only at the same heavy-route threshold / 需要正式工程独审时默认 Sol 6.2 xhigh，Astra 6.3 high 须过同一重型路线门槛 | Check the affected engineering boundaries / 核实际受影响的工程边界 |
 | Visual UI and interaction / 前端视觉与交互 | Route visual design and its implementation to Gemini. Use a lightweight visual model for styling, a senior single model for complex interaction, and an orchestrator for large multi-page work / 前端审美设计及对应实现统一交 Gemini；局部样式、复杂交互和大型多页分别用视觉模型、重型单模型和编排器 | Verify appearance by rendering and interacting. GPT can review state, data and permissions / 以渲染和操作核视觉，GPT 可审状态、数据与权限 |
 | Literature and dialogue / 文学与对白 | A single literary model / 单模型执笔 | Check the brief, voice and facts / 按设定、声音与事实核验 |
 
@@ -19,9 +28,9 @@ Track front-end visual work separately. For other routine assignments, choose by
 
 前端单列，常规非前端按能力匹配。在 GPT 额度池较大、Gemini 池较小的配置中，可用非前端历史派工的 Gemini 占比 **15%–25%** 观察双向偏差：持续偏低时找被忽略的适配工作，持续偏高时核实际额度压力，将适配的新单交回 GPT。按需裁剪观测带，不为比例拆单、追加独审或改派在途任务。
 
-If the project owner enables rush mode, keep only basic tasks suited to DS on DS 4.1 Flash max. Route all other model execution and formal review to Astra 6.2 xhigh in this configuration. Scripts and PMs keep their usual settings. Choose one reviewer outside the implementation team. A cluster that produced the implementation cannot provide its independent review. A manual handoff for exceptional design or review uses the same evidence and independence rules.
+If the project owner enables rush mode, keep only basic tasks suited to DS on DS 4.1 Flash max. Route all other model execution and formal review to Astra 6.3 xhigh in this configuration. Scripts and PMs keep their usual settings. Choose one reviewer outside the implementation team. A cluster that produced the implementation cannot provide its independent review. A manual handoff for exceptional design or review uses the same evidence and independence rules.
 
-项目作者开启赶工后，适配 DS 的基础任务继续用 DS 4.1 Flash max，示例中其余模型执行与正式审查统一用 Astra 6.2 xhigh。脚本和 PM 沿用原配置。每单正式审查由一位实现外审查者负责。已参与实现的集群只能自检。低频高难设计或审查可人工交接，回包按原合同验收。
+项目作者开启赶工后，适配 DS 的基础任务继续用 DS 4.1 Flash max，示例中其余模型执行与正式审查统一用 Astra 6.3 xhigh。脚本和 PM 沿用原配置。每单正式审查由一位实现外审查者负责。已参与实现的集群只能自检。低频高难设计或审查可人工交接，回包按原合同验收。
 
 ## Reception / 接收
 

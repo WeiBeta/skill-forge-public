@@ -59,7 +59,7 @@ flowchart LR
     H --> C
 ```
 
-- **Controller** owns scope, trade-offs, acceptance, and the authoritative ledger.
+- **Controller** owns scope, trade-offs, acceptance, and the authoritative ledger. Delegate work that can be accepted independently, and hand newly discovered implementation or follow-up checks back to the execution side.
 - **PM** (optional) binds the real execution and receiving contract via [`forge-pm-management`](skills/forge-pm-management/SKILL.md), then runs work orders through [`forge-work-dispatch`](skills/forge-work-dispatch/SKILL.md). Keep both skill directories and their `references/` together when using a PM.
 - **Executors** deliver complete work packages (implementation, focused checks, and evidence) inside their assigned paths.
 - **Independent reviewer** is added only when risk or project rules call for one, and must come from an instance that did not implement the candidate.
