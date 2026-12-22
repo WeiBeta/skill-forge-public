@@ -18,4 +18,4 @@ V1 and V2 are names used by some host versions; do not assume equivalent paramet
 
 ## PM 接收入口
 
-创建、复用或轮换时使用 [PM 管理](../skills/forge-pm-management/SKILL.md)，按实际工具选择接收通道并固定[接收合同](../skills/forge-pm-management/references/reception.md)。主控接独立 PM 的实质回执，PM 以实际工具收具体任务；有界等待、终态采集和交接沿该合同。已就绪后用[派工与回收](../skills/forge-work-dispatch/SKILL.md)逐单执行。
+创建、复用或轮换时使用 [PM 管理](../skills/forge-pm-management/SKILL.md)，按实际工具选择接收通道并固定[接收合同](../skills/forge-pm-management/references/reception.md)。主控仅等独立 PM 时沿约定的实质回执或交接续接；获准原生直派时，由主控在活动回合按直接父合同接收。有界等待、终态采集和交接沿各单合同。已就绪后用[派工与回收](../skills/forge-work-dispatch/SKILL.md)逐单执行。

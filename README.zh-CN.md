@@ -46,6 +46,10 @@
 | [`forge-ledger-reconcile`](skills/forge-ledger-reconcile/SKILL.md) | 台账校对：在阶段核对或证据冲突时，按任务证据链修正台账 |
 | [`forge-feedback`](skills/forge-feedback/SKILL.md) | 经验集中交付：平时本地积累工程经验，按固定截点异步集中交付 |
 
+## 可选主控交接
+
+经授权换席时使用[主控交接](optional/forge-controller-handoff/SKILL.md)。沿项目级技能入口安装整个可选技能目录，在本地填写[项目绑定模板](optional/forge-controller-handoff/binding.md)。流程覆盖前席落账、只读冷启动核对和授权后的唯一写权交割。十项核心可以独立使用。
+
 ## 角色分工与流转
 
 ```mermaid
@@ -86,7 +90,7 @@ cd skill-forge-public
 
 - **原生 Codex。** 从[原生适配说明](adapters/codex-native/README.md)开始，核对本机版本支持的工具与配置字段。
 - **第三方模型。** 需要额外的模型路由层时，参考 [OpenCodex 适配说明](adapters/opencodex/README.md)做本地验证。等待设置示例有明确的适用版本。
-- **派出去的活怎么收回来。** 原生 GPT 的直接父会话在活动回合内接事件或等待。第三方 PM 缺少可靠事件时，按约定间隔查询已知子任务。Bridge PM 从派出任务的实例拉取结果，每个等待窗口结束后先看有没有暂停指令。详见 [Bridge 收件说明](skills/forge-pm-management/references/bridge-receive.md)。
+- **派出去的活怎么收回来。** 原生结果由直接父会话在活动回合接收，获准直派的主控也承担直接父职责。缺少可靠事件时，第三方 PM 仅按授权对已知子任务作有界等待或精确确认。Bridge PM 从派出实例拉取已知任务的结果，每窗返回后先处理暂停。主控仅等待独立 PM 时，沿约定的实质回执或交接续接。详见[接收合同](skills/forge-pm-management/references/reception.md)。
 
 ## 哪些事情要在本机验证
 

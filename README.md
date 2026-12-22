@@ -46,6 +46,10 @@ Choose the skills your project uses and keep any references they link to.
 | [`forge-ledger-reconcile`](skills/forge-ledger-reconcile/SKILL.md) | Reconciling project tracking entries against verified task evidence |
 | [`forge-feedback`](skills/forge-feedback/SKILL.md) | Accumulating local project lessons and delivering batched updates at a fixed cut-off |
 
+## Optional controller handoff
+
+Use [controller handoff](optional/forge-controller-handoff/SKILL.md) for an authorized change of controller. Install the entire optional skill folder through your project's skill mechanism and fill the [project binding template](optional/forge-controller-handoff/binding.md) locally. It covers recording the outgoing state, a read-only cold-start check, and the authorized transfer of sole write authority. The ten core skills can be used independently.
+
 ## Roles and flow
 
 ```mermaid
@@ -86,7 +90,7 @@ Use your project's routing table to match model capability to the task and ident
 
 - **Native Codex.** The [native adapter](adapters/codex-native/README.md) shows how to check which tools and configuration fields your installation supports.
 - **Third-party models.** The [optional OpenCodex reference](adapters/opencodex/README.md) explains how to validate a routing layer. Its example wait settings apply to the versions listed there.
-- **Collecting results.** A native GPT parent receives events or waits in an active turn. A third-party PM without reliable events checks a known child at bounded intervals. A Bridge PM pulls the result from the instance that dispatched the task and checks for pauses between waits. See the [Bridge receiving guide](skills/forge-pm-management/references/bridge-receive.md).
+- **Collecting results.** The direct parent receives native results in an active turn, including a controller authorized to dispatch directly. Without reliable events, a third-party PM uses only authorized, bounded waits or precise checks for a known child. A Bridge PM pulls the known task's result from the dispatching instance and checks for pauses between windows. A controller waiting only for an independent PM resumes on the agreed substantive report or handoff. See the [receiving contract](skills/forge-pm-management/references/reception.md).
 
 ## What to check locally
 

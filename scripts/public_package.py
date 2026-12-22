@@ -35,6 +35,10 @@ REQUIRED = {
     "README.md", "README.zh-CN.md", "assets/hero.png", "release.json", "LICENSE",
     "third_party/mattpocock/LICENSE.txt", "scripts/public_package.py",
 }
+HANDOFF_FILES = {
+    f"optional/forge-controller-handoff/{name}"
+    for name in ("SKILL.md", "binding.md", "transfer.md")
+}
 VERSION = re.compile(r"(?:0|[1-9][0-9]{0,8})(?:\.(?:0|[1-9][0-9]{0,8})){2}")
 SHA256 = re.compile(r"[0-9a-f]{64}")
 DEVICE = re.compile(r"(?:con|prn|aux|nul|com[0-9]|lpt[0-9]|conin\$|conout\$)(?:\..*)?")
@@ -182,6 +186,8 @@ def release_identity(files, *, allow_legacy=False):
         raise ValueError("Historical public release needs legacy comparison mode")
     core = CORE_SKILLS if legacy_count is None else CORE_SKILLS[:legacy_count]
     required = REQUIRED | {f"skills/forge-{name}/SKILL.md" for name in core}
+    if tuple(map(int, version.split("."))) >= (0, 5, 3):
+        required |= HANDOFF_FILES
     if not required <= files.keys():
         raise ValueError("Required public source files are missing")
     if (

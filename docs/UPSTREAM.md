@@ -11,3 +11,7 @@ The work-goal method is original to skill-forge and uses AGPL-3.0-only. 工作�
 For 0.5.2 we kept the existing attribution pins and reviewed a newer upstream range. The review skill adapts one check from the upstream TDD guidance. Use an independent dependency contract or a recorded interaction to verify how a test double behaves. The review introduced no new upstream runtime dependency.
 
 0.5.2 保留原归属固定值，核对了新的上游差额。审查技能改写了上游 TDD 中的一项检查，用独立依赖合同或实际交互记录核验测试替身的行为。本轮未新增上游运行依赖。
+
+0.5.3 consolidates this project's own governance changes, including the optional controller handoff skill. The upstream attribution pins and MIT license remain as shipped.
+
+0.5.3 整合项目自身的治理差额，包括可选主控交接技能。上游归属固定值及 MIT 许可证沿原版保留。
