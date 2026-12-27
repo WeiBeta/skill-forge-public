@@ -11,9 +11,9 @@
       "sha256": "6c260faa0c615d3785e459090e93f719fdd26cb9ea3248d06656ce31bba98f3d"
     },
     {
-      "bytes": 863,
+      "bytes": 786,
       "path": "AGENTS.md",
-      "sha256": "65be64eced6103bece79534a952a0321e1153cde494d101488ba7114e44f4e91"
+      "sha256": "bf95fd5dce42b6a69723af999433d19ffc93382ec82e29759d239d2c15491ab6"
     },
     {
       "bytes": 34523,
@@ -21,14 +21,14 @@
       "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
     },
     {
-      "bytes": 10002,
+      "bytes": 12082,
       "path": "README.md",
-      "sha256": "0d1d37108031ed7073601906ec0a9a979937f3c1f8c1fbd1c4661f7dbfe99540"
+      "sha256": "28c47240b823b262f81bbb82861b5f9036aeb968e24ae5d7985622a37cea2a27"
     },
     {
-      "bytes": 9452,
+      "bytes": 11165,
       "path": "README.zh-CN.md",
-      "sha256": "fe6689c590f46e0eb6a895b31b5a28550cea475d85b111a7980bb4167676aa3f"
+      "sha256": "e8cdaa6bfe394064abb63ab476179464ea9c597848857b5324c288292aa9b62f"
     },
     {
       "bytes": 1767,
@@ -71,14 +71,14 @@
       "sha256": "5d708d572730a36187b0f80ae431057b4bddf309a31ef562c2f1137d65028e6c"
     },
     {
-      "bytes": 1811,
+      "bytes": 2938,
       "path": "docs/DEPLOYMENT-RECOVERY.md",
-      "sha256": "0a8c394815a14d1c4959a877af2030fc7323e017d819ec1175f12725763ed984"
+      "sha256": "ecf4adcf57cd4e3efd44f907122a1bc71e7ddae4cd196e68a6935384e193860d"
     },
     {
-      "bytes": 3855,
+      "bytes": 4656,
       "path": "docs/PACKAGES.md",
-      "sha256": "1a7cb3c52c51aec819eb5a865093375908ac097e914c14046778d5284bc3f95f"
+      "sha256": "45ca3303448d64b2ad0b946d552fea8eda4ae8e97ddf7e1187c42cdc377f0701"
     },
     {
       "bytes": 1154,
@@ -86,14 +86,14 @@
       "sha256": "06b8c8b36af407445b2aae87c390f037d38434e7ee351762c146d83eddf2e080"
     },
     {
-      "bytes": 1397,
+      "bytes": 2100,
       "path": "docs/QUICKSTART.md",
-      "sha256": "8e19b3f9c34c46f5f40c265baa3fbb349a7669308beeb2502c98623df5cad605"
+      "sha256": "b2e6eb510fc552ff9be68def9351b6dd3c0184e3fa45853b496856018d7bf05d"
     },
     {
-      "bytes": 1895,
+      "bytes": 13254,
       "path": "docs/RUNTIME-CONTRACT.md",
-      "sha256": "d181267a339f8c03afdab36e872d6c18f75890ade310e0bc6ceaa943dbf70076"
+      "sha256": "af87ed5dcd52a05578650957bb5236ddeaed85a3ac79113a5984203c804fefe1"
     },
     {
       "bytes": 1214,
@@ -111,9 +111,9 @@
       "sha256": "d413b77c2fd354e4758ba5451e331d8a09191021536dabee1fa23e7856c41b2b"
     },
     {
-      "bytes": 11067,
+      "bytes": 13812,
       "path": "docs/WORK-DISPATCH-MODELS.md",
-      "sha256": "eb2165367c098cec4170f559e471b0758667d70e8a94221a0e57a96279a02d90"
+      "sha256": "612df6ba58ed481db106acd0f0222dcc94e41a1e7f8f105391a664b1c59bf3ae"
     },
     {
       "bytes": 896,
@@ -123,7 +123,7 @@
     {
       "bytes": 5985,
       "path": "optional/forge-controller-handoff/SKILL.md",
-      "sha256": "56043bdeaa4cd3c9361280ac75b4855654ee8d5af4e54af3ec89b95a3880f665"
+      "sha256": "9df5e9ac1ea898b8a4c137e1fa1c3d4556328448740b1db67d13877181da5e22"
     },
     {
       "bytes": 2514,
@@ -143,7 +143,7 @@
     {
       "bytes": 345,
       "path": "release.json",
-      "sha256": "d6543f1777fd57c50e1c10a9dd0df135561454f7c0cbf16f2d2d952b287ad7d1"
+      "sha256": "2b10514c2e12b3090e742930618904b6e194e0621522595fbf580010a62b7e4f"
     },
     {
       "bytes": 15313,
@@ -151,9 +151,9 @@
       "sha256": "2e86620c2d05c1877940ea30820340a1627b0aff6247292a5292ede51ee2bbc4"
     },
     {
-      "bytes": 3605,
+      "bytes": 4109,
       "path": "skills/forge-agent-recovery/SKILL.md",
-      "sha256": "40f8d7ab2da9fbeadc7a256a660307dfd8880ddf9b534730555e845236326a96"
+      "sha256": "0a4c987a838c86047ba1cf523b130fe6d538902652df0847114e4945f20c94de"
     },
     {
       "bytes": 508,
@@ -163,7 +163,7 @@
     {
       "bytes": 3105,
       "path": "skills/forge-code-review/SKILL.md",
-      "sha256": "6eb585c991112fc19b9a177fb123b6d3700103c1800dcb10561115048b2714c9"
+      "sha256": "5309950aa7b6fd094cfa83f9f552a131cf2578ce35d86ae94caf6ed26d2e122b"
     },
     {
       "bytes": 536,
@@ -178,7 +178,7 @@
     {
       "bytes": 2363,
       "path": "skills/forge-diagnosing-bugs/SKILL.md",
-      "sha256": "81d4d9eccd59b2c910fedbd323d45fa4cd3e31468e13ff41289034ce5d0414f9"
+      "sha256": "6b03accefb857cd986cb8cdb845eb3ee0d905444cdab66ffd5e931f278383b07"
     },
     {
       "bytes": 536,
@@ -193,7 +193,7 @@
     {
       "bytes": 1503,
       "path": "skills/forge-domain-modeling/SKILL.md",
-      "sha256": "545af3f1ac67f10a2285de18e92faa7c2f912b2a26a4bb8988227b0621d2da4a"
+      "sha256": "71f9145022b50986e5596aab05fd24edfac3899a0defe62def08ffea1e921317"
     },
     {
       "bytes": 536,
@@ -208,7 +208,7 @@
     {
       "bytes": 3437,
       "path": "skills/forge-feedback/SKILL.md",
-      "sha256": "1b761b522a8ba8a948ebc152112cd6c3efc903bea2608e964f7fc3a25b11c8cc"
+      "sha256": "56ad47d0a08919d7128f94faeecb2ec336d1c6872e0f91f9cb23ade1e3ebdd6d"
     },
     {
       "bytes": 1947,
@@ -218,7 +218,7 @@
     {
       "bytes": 2933,
       "path": "skills/forge-ledger-reconcile/SKILL.md",
-      "sha256": "13f18988fc5c0b19a709e284c9a5b6d94ab81498067d80834f93b174be8143a7"
+      "sha256": "b5ad52dcb6cd6bdbf0fe6db627734e0c69bace13060217388cf73bf81bbc6aca"
     },
     {
       "bytes": 420,
@@ -226,9 +226,9 @@
       "sha256": "b6e5d7cfdf53cea5b7eaf717ad6af22079dbaaafa36b09941a607e2eb7ecd7fa"
     },
     {
-      "bytes": 2140,
+      "bytes": 2314,
       "path": "skills/forge-pm-management/SKILL.md",
-      "sha256": "1907d6d9e5f870030c063a5c267698debb01e5d9cbf9bf6c689fc9c44e382490"
+      "sha256": "841d290aa6596e98e1a0c2e17889b4b1b247e09058e761adbd4a6388519274e7"
     },
     {
       "bytes": 2933,
@@ -236,14 +236,14 @@
       "sha256": "6e44dac7fbb009ae4785db48c3cbe1ad10175eedafdbaf0695d9943b4da98633"
     },
     {
-      "bytes": 7143,
+      "bytes": 9696,
       "path": "skills/forge-pm-management/references/reception.md",
-      "sha256": "ca45806f948e0821c5af362510afb9530cca94842a2085c8d0b319a85d1bb097"
+      "sha256": "8f3dee985f22fa0607653bddd1e384fdccf2621b5fc9d612d2b5503d884fba13"
     },
     {
-      "bytes": 7269,
+      "bytes": 8201,
       "path": "skills/forge-work-dispatch/SKILL.md",
-      "sha256": "a70beac0cabe8f6f077e191555fa345d534792be56a3b45eeac66fa25b1f0cfe"
+      "sha256": "58e8bd32ebebcd6907c5ee3c35b834c736ef76691b48279d38c5bef534870b02"
     },
     {
       "bytes": 536,
@@ -251,24 +251,24 @@
       "sha256": "855bc6182131ea527239e4f8d57562b247843b62792b8c832b85cc2c7ef8bc74"
     },
     {
-      "bytes": 1534,
+      "bytes": 3112,
       "path": "skills/forge-work-dispatch/references/runtime.md",
-      "sha256": "feabdb1a01c11ca334ff48d8802c413aa83c18a1fec3e89c18da874fb61ae2cf"
+      "sha256": "a7161bb5695198740c5c97925dccf94660bfb737bf7c0575c9019d2240b95dd5"
     },
     {
-      "bytes": 1993,
+      "bytes": 2148,
       "path": "skills/forge-work-dispatch/references/work-orders.md",
-      "sha256": "71bd8962278bd85edb63447af17cf51a7b624be8beb2f8e8ff9870357309927f"
+      "sha256": "3fa12dd69afe51b75aa2f1464c52f1bb8c9212d9ead265c35ad8a3b5a8049b39"
     },
     {
       "bytes": 2162,
       "path": "skills/forge-work-goal/SKILL.md",
-      "sha256": "444f327b26cefaf719e6c4ae68eac9cfd03b8f78f6d1703ef15b6d611b98c654"
+      "sha256": "8f582b2ae48a699b76788abf2d801eaad8ef68771f00c8ec76e5ea0998505ced"
     },
     {
       "bytes": 2321,
       "path": "skills/forge-writing-for-agents/SKILL.md",
-      "sha256": "c6f92d2b79ae8f2b43cc6def2b93a35381e170dda03e2ceeaead887069ee8246"
+      "sha256": "891e15657545b454522eb8e3ca1197d28d481f9351e1a3a9f18a14430023e7bc"
     },
     {
       "bytes": 536,
@@ -281,29 +281,29 @@
       "sha256": "3cdde0778d9fb3b9378ba3e21b66d01e6f5c7de06aad0a8bf35b741f72414024"
     },
     {
-      "bytes": 2968,
+      "bytes": 2420,
       "path": "templates/project/AGENTS.md",
-      "sha256": "b0872e4c6ec7a68ba87a12e677a7f1c04766374221b10c85cf653bb6f13ac4bb"
+      "sha256": "1aba7aa237f441fbe39f8f594328da87a9798e3d5380d14807b7c8d17f53df86"
     },
     {
-      "bytes": 7996,
+      "bytes": 10731,
       "path": "templates/project/docs/MANAGEMENT.md",
-      "sha256": "a0dab2fabe67496f74af188cbb1902792b654af1e7719040b32002624eac39da"
+      "sha256": "f573cbac7574164a74e90c3bee32de0200cc51f56f38489cf91fe0e0f3c8c42e"
     },
     {
-      "bytes": 1874,
+      "bytes": 2156,
       "path": "templates/project/docs/roles/controller.md",
-      "sha256": "a75dda0a71865508c5bffdaaa11de1db9b99fafc0b2f2025cbbb3ef692f31388"
+      "sha256": "34aba05182a34394bf8e96415b754d80ec9604986b98daf9d1921a1ff751e2e8"
     },
     {
-      "bytes": 1112,
+      "bytes": 1145,
       "path": "templates/project/docs/roles/executor.md",
-      "sha256": "8448c4cac37add5f7484763482e0e6eff77acb30f35643d190ae707623e81baa"
+      "sha256": "f09aacfbe1606e6d365ff5776a11046fcd244d0867fb845c68f99491f7e1bda6"
     },
     {
-      "bytes": 1672,
+      "bytes": 1768,
       "path": "templates/project/docs/roles/pm.md",
-      "sha256": "d6747bdd0809f914b7206919f49a011a9b47c2a8edf0cf71670baf804cb2c267"
+      "sha256": "29ab5f862d30241bcf487ed0dd7cffd20fbabf7cfbe7212b30be980b2db5bc35"
     },
     {
       "bytes": 1103,
@@ -332,8 +332,8 @@
     }
   ],
   "kind": "public-source",
-  "product_version": "0.5.3",
+  "product_version": "1.0.0",
   "public_revision": 1,
   "schema_version": 1,
-  "tree_sha256": "22be89aaac7df193e65272447b6d30f67bec02a9ec39e22d49e4a74e030348e7"
+  "tree_sha256": "70f6d310fcc302bce3934badfec6dbe61a7b9278877661d43d1e78b29d347ab8"
 }

@@ -4,6 +4,8 @@
 
 # 神机百炼 / skill-forge-public
 
+**Skill Forge 1.0.0 · Infinite**
+
 **一套用于组织多 Agent 工程协作的纯文本范本、技能集与交接合同。**
 
 **简体中文** · [English](README.md) · [快速开始](docs/QUICKSTART.md) · [工程架构](docs/ARCHITECTURE.md)
@@ -13,6 +15,16 @@
 ![OpenCodex可选参考](https://img.shields.io/badge/OpenCodex-optional_reference-d9a441)
 
 </div>
+
+## Infinite 模式
+
+有时验收只差一份已获准补取的证据，执行者却交了计划。另一些时候材料早已齐备，下一轮又重做一遍。[Infinite](docs/RUNTIME-CONTRACT.md#infinite) 让各岗对照原验收标准，判断该补证还是交付。执行者在授权范围内补缺，主控把新增工程工作交回执行侧，PM 负责收件。门禁、独审、回执和收尾齐备就交付。暂停、被拒、到限或副作用不明，先停对应动作。
+
+在测试副本里挑[一件可逆的小任务](docs/QUICKSTART.md)，在新工单写明“只用基础规则”，固定验收项、收件人、截止和预算。先试证据齐备能否收口，再试缺一项已授权的签收。直接父在活动回合续收；只等独立回执默认留断点。想试事件挂起，先验证输入能推入本活动回合。想加做防早停检查，须另核当前组合稳定、推理档至少 high 且获准显式启用。关闭时保留原单、在途和已耗预算。
+
+**缺少许可、上游未交数据或通道中断时，先挂起受阻步骤。** 记下缺什么、谁能解决、剩余预算和恢复条件，按工单交有权人升级处置。严禁为“保持推进”自造复杂绕道工具链。事件挂起要求宿主能把输入推入活动回合，纯命令行等待文件落盘不满足条件。
+
+[本地样本和自验表](docs/RUNTIME-CONTRACT.md#local-evidence)列出实际中断、离线推演和口答的区别。试用沿现有工具、岗位、档位和期限。本地记录无法预测唤醒可靠性或运行成本。
 
 ## 为什么要做这套东西
 
@@ -31,7 +43,7 @@
 
 ### 十项可按需选用的技能
 
-按项目需要选用 `skills/` 下的技能，并保留其引用的参考资料。
+按项目需要选用技能，按[安装布局](docs/PACKAGES.md#installation)保留关联技能、参考资料、许可和来源。
 
 | 技能 | 解决的事 |
 | --- | --- |
@@ -48,7 +60,7 @@
 
 ## 可选主控交接
 
-经授权换席时使用[主控交接](optional/forge-controller-handoff/SKILL.md)。沿项目级技能入口安装整个可选技能目录，在本地填写[项目绑定模板](optional/forge-controller-handoff/binding.md)。流程覆盖前席落账、只读冷启动核对和授权后的唯一写权交割。十项核心可以独立使用。
+经授权换席时使用[主控交接](optional/forge-controller-handoff/SKILL.md)。沿项目级技能入口安装整个可选技能目录，在本地填写[项目绑定模板](optional/forge-controller-handoff/binding.md)。流程覆盖前席落账、只读冷启动核对和授权后的唯一写权交割。十项核心无需此可选模块。PM 就绪不移交主控权。
 
 ## 角色分工与流转
 
@@ -90,7 +102,7 @@ cd skill-forge-public
 
 - **原生 Codex。** 从[原生适配说明](adapters/codex-native/README.md)开始，核对本机版本支持的工具与配置字段。
 - **第三方模型。** 需要额外的模型路由层时，参考 [OpenCodex 适配说明](adapters/opencodex/README.md)做本地验证。等待设置示例有明确的适用版本。
-- **派出去的活怎么收回来。** 原生结果由直接父会话在活动回合接收，获准直派的主控也承担直接父职责。缺少可靠事件时，第三方 PM 仅按授权对已知子任务作有界等待或精确确认。Bridge PM 从派出实例拉取已知任务的结果，每窗返回后先处理暂停。主控仅等待独立 PM 时，沿约定的实质回执或交接续接。详见[接收合同](skills/forge-pm-management/references/reception.md)。
+- **派出去的活怎么收回来。** 原生结果由直接父会话在活动回合接收，获准直派的主控也承担直接父职责。缺少可靠事件时，第三方 PM 仅按授权对已知子任务作有界等待或精确确认。Bridge PM 从派出实例拉取已知任务的结果，每窗返回后先处理暂停。主控仅等待独立 PM 时默认留断点，沿约定的实质回执或交接续办。详见[接收合同](skills/forge-pm-management/references/reception.md)。
 
 ## 哪些事情要在本机验证
 

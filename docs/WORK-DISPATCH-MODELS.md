@@ -4,9 +4,13 @@ Choose an executor by the work, then bind the actual model or execution mode ava
 
 按任务选择执行者，在项目内绑定实际可用的模型、模式和参数。岗位依授权确定职责与通道。执行、审查和升级均按项目现行选型表判断模型是否胜任任务。选型表独立于技能。初装只启用所需通道，新工单及明确业务续接采用新路由。在途和服务恢复沿原合同。常规执行与独审中，Sol 6.2 用 xhigh，Astra 6.3 用 high。
 
-For enabled DeepSeek roles, use OpenCode Go / DeepSeek V4.1 Flash for new work and explicitly resumed business work. Do not select V4 Pro or fall back to CommandCode. Explicitly request high for coordination and max for authorized basic execution. Keep project-authorized lower-effort exceptions. If the required route or effort is unavailable, stop the affected work and report to the controller.
+Reserve Terra 6.1 low by default for native GPT PM coordination. Exclude it from routine implementation, independent review and re-verification.
 
-已启用的 DeepSeek 岗位在新单和明确业务续接中使用 OpenCode Go / DeepSeek V4.1 Flash。禁止选 V4 Pro 或回退 CommandCode。显式传档，协调用 high，获准的基础执行用 max，保留项目明确的低档例外。指定通道或档位不可用时，停受影响工作并交主控。
+Terra 6.1 / low 默认仅承担 GPT 原生 PM 协调，不进入常规执行、独审或复验。
+
+On new orders and approved business continuations, use DeepSeek V4.1 Flash only on the project’s previously approved route for that role. Do not select V4 Pro or switch providers if that channel fails. Explicitly request high for coordination and max for authorized basic execution. Keep project-authorized lower-effort exceptions. A model name alone cannot select a provider or authorize a channel. If the required route or effort is unavailable, stop the affected work and report to the controller.
+
+已启用的 DeepSeek 岗位在新单和明确业务续接中使用 DeepSeek V4.1 Flash。沿已核准的指定通道，禁选 V4 Pro 或换供应通道回退。显式传档，协调用 high，获准的基础执行用 max，保留项目明确的低档例外。展示名不确定供应通道，也不授予通道权限。指定通道或档位不可用时，停受影响工作并交主控。
 
 For new work, business resumption, reassignment, independent review and re-verification, choose the route from the remaining decisions and available evidence before considering instance reuse. A diagnosed fix or a recheck against an established counterexample uses the routine route suited to the remaining work. Cross-system scope, task tier, prior routing and instance identity are insufficient on their own to justify escalation.
 
@@ -18,9 +22,9 @@ When using the heavy route under routine routing, the controller records one lin
 
 | Work / 工作 | Example route / 选型示例 | Evidence / 核验 |
 | --- | --- | --- |
-| Repeatable checks / 固定核验 | Script, or Terra 6.1 low / 脚本，必要时用轻量代理 | Fixed input and output / 比对输入与输出 |
+| Fixed-step collection, mapping and mechanical checks / 固定步骤的采集、映射与机械核对 | Prefer deterministic scripts. If an agent is necessary, explicitly request DeepSeek V4.1 Flash max only when the project has enabled and authorized this route. If unavailable, stop the affected work and report to the controller / 优先确定性脚本。确需代理时，仅在项目已启用且获准使用该路由时显式选 DeepSeek V4.1 Flash max。不可用则停受影响工作并交主控 | Fixed input and output / 比对固定输入与输出 |
 | Governance and skill changes / 工程约束与技能修订 | Engineering specialist / 工程执行者 | Verify the changed behavior; keep lightweight workers on bounded tasks / 按变化的行为核验，轻量执行者承担边界清晰的小任务 |
-| Small bounded feature / 规格明确的小功能 | OpenCode Go / DeepSeek V4.1 Flash max | Contract tests / 契约测试 |
+| Small bounded feature / 规格明确的小功能 | DeepSeek V4.1 Flash max | Contract tests / 契约测试 |
 | Implementation and repair / 常规实现与修复 | Sol 6.2 xhigh for backend work. For cross-module simplification with clear interfaces and tests, a single model suited to structural simplification is also a fit / 后端常规用 Sol 6.2 xhigh，有接口和回归用例的跨模块精简可交擅长结构精简的单模型 | Check the affected behavior / 核受影响行为 |
 | Coupled state and recovery, or a hard-to-split algorithm / 联动状态与失败恢复，或难拆算法 | Astra 6.3 high when the heavy-route threshold is met / 满足重型路线门槛时选 Astra 6.3 high | Check state transitions and failure recovery / 核状态转换与失败恢复 |
 | Diagnosis and focused review / 诊断与聚焦独审 | A coding specialist for routine review. Use a senior Gemini single model for system-wide diagnosis, architecture simplification and high-impact review / 常规审查交编码专长模型，全局诊断、架构精简与重点独审可交 Gemini 重型单模型 | Ground findings in code, specifications or tests / 按源码、规格或测试核实发现 |
@@ -32,17 +36,17 @@ Track front-end visual work separately. For other routine assignments, choose by
 
 前端单列，常规非前端按能力匹配。在 GPT 额度池较大、Gemini 池较小的配置中，可用非前端历史派工的 Gemini 占比 **15%–25%** 观察双向偏差：持续偏低时找被忽略的适配工作，持续偏高时核实际额度压力，将适配的新单交回 GPT。按需裁剪观测带，不为比例拆单、追加独审或改派在途任务。
 
-If the project owner enables rush mode, keep eligible basic tasks on OpenCode Go / DeepSeek V4.1 Flash max where DeepSeek basic execution is enabled. Route all other model execution and formal review to Astra 6.3 xhigh in this configuration. Scripts and PMs keep their usual settings. Choose one reviewer outside the implementation team. A cluster that produced the implementation cannot provide its independent review. A manual handoff for exceptional design or review uses the same evidence and independence rules.
+If the project owner enables rush mode, keep eligible basic tasks on DeepSeek V4.1 Flash max where DeepSeek basic execution is enabled. Route all other model execution and formal review to Astra 6.3 xhigh in this configuration. Scripts and PMs keep their usual settings. Choose one reviewer outside the implementation team. A cluster that produced the implementation cannot provide its independent review. A manual handoff for exceptional design or review uses the same evidence and independence rules.
 
-项目作者开启赶工后，已启用 DeepSeek 基础执行的项目，适配的任务继续用 OpenCode Go / DeepSeek V4.1 Flash max，示例中其余模型执行与正式审查统一用 Astra 6.3 xhigh。脚本和 PM 沿用原配置。每单正式审查由一位实现外审查者负责。已参与实现的集群只能自检。低频高难设计或审查可人工交接，回包按原合同验收。
+项目作者开启赶工后，已启用 DeepSeek 基础执行的项目，适配的任务继续用 DeepSeek V4.1 Flash max，示例中其余模型执行与正式审查统一用 Astra 6.3 xhigh。脚本和 PM 沿用原配置。每单正式审查由一位实现外审查者负责。已参与实现的集群只能自检。低频高难设计或审查可人工交接，回包按原合同验收。
 
 ## Reception / 接收
 
 | PM type / 通道 | Example PM / 协调示例 | How it receives work results / 接收方式 |
 | --- | --- | --- |
 | Native GPT subagents | Terra 6.1 low | Direct parent receives supported events or waits in an active turn / 直接父会话在有效回合内接事件或等待 |
-| Third-party subagents | OpenCode Go / DeepSeek V4.1 Flash high | Without reliable events, use bounded, low-frequency waits for known children / 无可靠事件时对已知子任务低频有界接收 |
-| Agent Bridge | OpenCode Go / DeepSeek V4.1 Flash high | Pull known tasks for one bounded window per call. Process pause or new work before the next window / 每次拉取一个有界窗口，先处理暂停或插单再续收 |
+| Third-party subagents | DeepSeek V4.1 Flash high | Without reliable events, use bounded, low-frequency waits for known children / 无可靠事件时对已知子任务低频有界接收 |
+| Agent Bridge | DeepSeek V4.1 Flash high | Pull known tasks for one bounded window per call. Process pause or new work before the next window / 每次拉取一个有界窗口，先处理暂停或插单再续收 |
 
 For a local Agent Bridge installation already enabled by the project, point the project's dispatch entry to its approved local Bridge instructions. Read them before dispatching a new order that explicitly uses that channel. If the pointer or instructions are unavailable, stop that order and refer it to the controller. The project owns the task, route, PM, budget, write scope and acceptance. Native work and in-flight orders retain their existing contracts.
 
@@ -56,6 +60,16 @@ For an orchestrator, select the exact ID from the installed CLI catalog. Start a
 
 编排器按已安装 CLI 的目录选精确 ID。当前端将多个选项合组时，仍以 CLI 可用的选择器为准。新开会话；CLI 不支持独立强度参数时省略该字段。分别记录派发前校验、worker 拒绝与服务端实际档位。
 
-The controller waiting only for an independent PM resumes on the agreed substantive report or handoff. When authorized to dispatch a native child directly, the controller receives it as the direct parent in the active turn. Keep separate deadlines and resource ownership per task. Bind a mode with automatic effort by its host contract, omitting the effort field when required. Record internal model identity, cost and suitability only to the extent evidenced.
+The examples above do not activate the narrow V1 exception. Receive in-flight work first. When only an independent report remains, normally save a checkpoint. Use event suspension only under the [runtime contract](RUNTIME-CONTRACT.md#infinite). When authorized to dispatch a native child directly, the controller receives it as the direct parent in the active turn. Keep separate deadlines and resource ownership per task. Bind a mode with automatic effort by its host contract, omitting the effort field when required. Record internal model identity, cost and suitability only to the extent evidenced.
 
-主控仅等独立 PM 时，沿约定的实质回执或交接续接。获准原生直派时，主控作为直接父在活动回合接收。每单分别绑定截止和资源归属。自动强度模式按宿主合同省略相应字段。内部模型身份、成本、任务适用性分别以可核证据记载。见 [PM 接收合同 / Reception contract](../skills/forge-pm-management/references/reception.md)。
+上表示例不能启用 V1 特例。混合派工先收在途。仅等独立 PM 时默认留断点按实质回执或交接续办，事件挂起另核运行合同。获准原生直派时，主控作为直接父在活动回合接收。每单分别绑定截止和资源归属。自动强度模式按宿主合同省略相应字段。内部模型身份、成本、任务适用性分别以可核证据记载。见 [PM 接收合同 / Reception contract](../skills/forge-pm-management/references/reception.md)。
+
+## Acceptance before delivery / 交付前核验
+
+With [Infinite](RUNTIME-CONTRACT.md#infinite) enabled, use the Keep-Going Check only at high effort or above on a verified stable combination. Check assigned deliverables, gates, review, receipts and closeout. Continue immediately actionable work within your role and authority. Return engineering gaps to executors. PMs refer decisions to the controller. Name an owner for blocked work. Deliver once accepted. Pause, refusal, exhausted limits or uncertainty about effects or budget stop affected actions. Lower or unverified settings retain applicable bounded waits, checkpoint recovery and completion on acceptance. Existing work, routing and budgets stay bound across model changes and handoffs.
+
+启用 [Infinite](RUNTIME-CONTRACT.md#infinite) 后，仅已核稳定的 high 及以上推理档做 Keep-Going Check。核本岗交付、门禁、独审、回执和收尾，续办立即可做的授权工作。工程缺口交执行侧，PM 交主控裁决，受阻具名交接，验收齐备即交付。暂停、拒绝、到限或副作用和余额任一不明，先停相应动作。低档及未核稳组合只用适用的基础等待、断点恢复和验收即止。换模或交接沿原在途、路由与预算。
+
+See the [local evidence matrix](RUNTIME-CONTRACT.md#local-evidence) before opting in. A routing example or a successful wake-up cannot establish stability. Keep existing assignments on their approved routes. For a basic trial, omit the extra check and stop at acceptance.
+
+按[本地证据矩阵](RUNTIME-CONTRACT.md#local-evidence)核准入。选型表和一次唤醒都不能证明组合稳定。在途沿原路由，基础试用不启用额外检查，齐备即交付。

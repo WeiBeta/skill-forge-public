@@ -4,6 +4,8 @@
 
 # 神机百炼 / skill-forge-public
 
+**Skill Forge 1.0.0 · Infinite**
+
 **Templates, skills, and handoff contracts for running multiple coding agents without losing track of who changed what.**
 
 [简体中文](README.zh-CN.md) · **English** · [Quickstart](docs/QUICKSTART.md) · [Architecture](docs/ARCHITECTURE.md)
@@ -13,6 +15,16 @@
 ![Optional OpenCodex reference](https://img.shields.io/badge/OpenCodex-optional_reference-d9a441)
 
 </div>
+
+## Infinite mode
+
+An executor might stop at a plan when one authorized receipt is still missing. A second run might repeat a check that already passed. [Infinite](docs/RUNTIME-CONTRACT.md#infinite) helps each role spot the difference and work toward the original acceptance criteria. Executors close authorized gaps. Controllers return new engineering work to executors. PMs collect results. Deliver once the required checks, independent review, receipts and closeout are complete. A pause, refusal, exhausted limit or unknown side effect stops the affected action.
+
+Try [one reversible task](docs/QUICKSTART.md) in a test copy under a new order. Record acceptance criteria, recipient, deadline and budget. Try a complete case, then one missing an authorized receipt. Direct parents keep receiving in the active turn. Save a checkpoint by default when only an independent report remains. Test live delivery before trying event suspension. An extra check for premature stopping requires separate stability evidence for your combination, high effort or above, and explicit authorization and opt-in. When switching it off, preserve active contracts, pending work and usage.
+
+**Blocked by a missing permission, overdue input or a broken channel?** Pause the affected step. Record what is missing, who can resolve it, the remaining budget and when to resume. Hand it to the authorized decision maker if the order calls for escalation. Never build a complex workaround just to keep moving. A host must deliver events to the active turn before you can use event suspension. A terminal waiting for a file cannot do that on its own.
+
+See [local observations and checks to run yourself](docs/RUNTIME-CONTRACT.md#local-evidence). The workflow uses your existing tools and preserves roles, effort and deadlines. Local results do not predict wake-up reliability or runtime cost.
 
 ## Why this exists
 
@@ -31,7 +43,7 @@ Two coding agents edit the same area in parallel and step on each other's change
 
 ### Ten reusable skills
 
-Choose the skills your project uses and keep any references they link to.
+Choose the skills your project uses. Follow the [installation layout](docs/PACKAGES.md#installation) to keep linked skills, references, licenses and source records together.
 
 | Skill | Focus |
 | --- | --- |
@@ -48,7 +60,7 @@ Choose the skills your project uses and keep any references they link to.
 
 ## Optional controller handoff
 
-Use [controller handoff](optional/forge-controller-handoff/SKILL.md) for an authorized change of controller. Install the entire optional skill folder through your project's skill mechanism and fill the [project binding template](optional/forge-controller-handoff/binding.md) locally. It covers recording the outgoing state, a read-only cold-start check, and the authorized transfer of sole write authority. The ten core skills can be used independently.
+Use [controller handoff](optional/forge-controller-handoff/SKILL.md) for an authorized change of controller. Install the entire optional skill folder through your project's skill mechanism and fill the [project binding template](optional/forge-controller-handoff/binding.md) locally. It covers recording the outgoing state, a read-only cold-start check, and the authorized transfer of sole write authority. The core skills do not require this optional module. PM readiness never transfers control.
 
 ## Roles and flow
 
@@ -90,7 +102,7 @@ Use your project's routing table to match model capability to the task and ident
 
 - **Native Codex.** The [native adapter](adapters/codex-native/README.md) shows how to check which tools and configuration fields your installation supports.
 - **Third-party models.** The [optional OpenCodex reference](adapters/opencodex/README.md) explains how to validate a routing layer. Its example wait settings apply to the versions listed there.
-- **Collecting results.** The direct parent receives native results in an active turn, including a controller authorized to dispatch directly. Without reliable events, a third-party PM uses only authorized, bounded waits or precise checks for a known child. A Bridge PM pulls the known task's result from the dispatching instance and checks for pauses between windows. A controller waiting only for an independent PM resumes on the agreed substantive report or handoff. See the [receiving contract](skills/forge-pm-management/references/reception.md).
+- **Collecting results.** The direct parent receives native results in an active turn, including a controller authorized to dispatch directly. Without reliable events, a third-party PM uses only authorized, bounded waits or precise checks for a known child. A Bridge PM pulls the known task's result from the dispatching instance and checks for pauses between windows. When only an independent PM report is pending, the controller normally saves a checkpoint and resumes on substantive input or handoff. See the [receiving contract](skills/forge-pm-management/references/reception.md).
 
 ## What to check locally
 
