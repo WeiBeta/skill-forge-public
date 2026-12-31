@@ -4,7 +4,7 @@
 
 # 神机百炼 / skill-forge-public
 
-**Skill Forge 1.0.0 · Infinite**
+**Skill Forge 1.1.0 · Standalone**
 
 **Templates, skills, and handoff contracts for running multiple coding agents without losing track of who changed what.**
 
@@ -32,6 +32,8 @@ Two coding agents edit the same area in parallel and step on each other's change
 
 `skill-forge-public` addresses that failure mode with plain-text engineering rules, ten focused skills, and adapter references. It is not a background scheduler or an orchestration daemon. Start with a short charter and one bounded task; add roles only when parallel work justifies the coordination cost.
 
+Standalone gives the executor room to finish an authorized, isolated work package and gives the controller concrete evidence for acceptance. Use [the guide for engineering leads](docs/AUTONOMOUS-GOVERNANCE.md) to adapt the checks, review and handoff to your project. The core workflow works with local tools and does not require a particular host or dispatcher.
+
 ## What you get
 
 | Failure mode | What the kit provides |
@@ -51,7 +53,7 @@ Choose the skills your project uses. Follow the [installation layout](docs/PACKA
 | [`forge-code-review`](skills/forge-code-review/SKILL.md) | Spec-and-evidence review of frozen candidates and diffs |
 | [`forge-diagnosing-bugs`](skills/forge-diagnosing-bugs/SKILL.md) | Layer-by-layer fault isolation from raw evidence |
 | [`forge-domain-modeling`](skills/forge-domain-modeling/SKILL.md) | Clarifying ambiguous terms, states, and authority boundaries |
-| [`forge-work-goal`](skills/forge-work-goal/SKILL.md) | Estimating a milestone from the past 24 hours of verified delivery, defining acceptance and handing the result back to the user |
+| [`forge-work-goal`](skills/forge-work-goal/SKILL.md) | Estimate conventional engineering effort at eight productive hours per person-day, and report calendar duration and model usage separately |
 | [`forge-pm-management`](skills/forge-pm-management/SKILL.md) | Initializing a PM and binding its actual receiving channel |
 | [`forge-work-dispatch`](skills/forge-work-dispatch/SKILL.md) | Freezing work orders, routing tasks, and collecting receipts |
 | [`forge-agent-recovery`](skills/forge-agent-recovery/SKILL.md) | Resume the same native agent after a transient 429, 502, or the specified model-capacity message. All three share the work order’s limit of up to 3 attempts. |

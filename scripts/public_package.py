@@ -39,6 +39,7 @@ HANDOFF_FILES = {
     f"optional/forge-controller-handoff/{name}"
     for name in ("SKILL.md", "binding.md", "transfer.md")
 }
+PROJECT_ROOT_LIMITS = {"AGENTS.md": 31_000, "templates/project/AGENTS.md": 2_500}
 VERSION = re.compile(r"(?:0|[1-9][0-9]{0,8})(?:\.(?:0|[1-9][0-9]{0,8})){2}")
 SHA256 = re.compile(r"[0-9a-f]{64}")
 DEVICE = re.compile(r"(?:con|prn|aux|nul|com[0-9]|lpt[0-9]|conin\$|conout\$)(?:\..*)?")
@@ -186,8 +187,11 @@ def release_identity(files, *, allow_legacy=False):
         raise ValueError("Historical public release needs legacy comparison mode")
     core = CORE_SKILLS if legacy_count is None else CORE_SKILLS[:legacy_count]
     required = REQUIRED | {f"skills/forge-{name}/SKILL.md" for name in core}
-    if tuple(map(int, version.split("."))) >= (0, 5, 3):
+    version_parts = tuple(map(int, version.split(".")))
+    if version_parts >= (0, 5, 3):
         required |= HANDOFF_FILES
+    if version_parts >= (1, 1, 0):
+        required |= PROJECT_ROOT_LIMITS.keys()
     if not required <= files.keys():
         raise ValueError("Required public source files are missing")
     if (
@@ -197,7 +201,23 @@ def release_identity(files, *, allow_legacy=False):
         or data["license"] != LICENSE or data["core_skills"] != list(core)
     ):
         raise ValueError("Invalid public release identity")
+    if version_parts >= (1, 1, 0):
+        for path, ceiling in PROJECT_ROOT_LIMITS.items():
+            check_project_root(path, files[path], ceiling)
     return {key: data[key] for key in ("product_version", "public_revision")}
+
+
+def check_project_root(path, data, ceiling):
+    if len(data) > ceiling:
+        raise ValueError(f"{path}: project root exceeds {ceiling} bytes")
+    try:
+        text = data.decode("utf-8")
+    except UnicodeError:
+        raise ValueError(f"{path}: expected UTF-8 project root") from None
+    if text.startswith("\ufeff") or "\r" in text or "\0" in text:
+        raise ValueError(f"{path}: invalid public text encoding or line endings")
+    if not text.strip():
+        raise ValueError(f"{path}: empty project root")
 
 
 def make_manifest(files, *, allow_legacy=False):

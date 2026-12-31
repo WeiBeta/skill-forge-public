@@ -14,9 +14,9 @@ For an original Release ZIP, optionally pass `--zip-sha256` or `--tree-sha256` w
 
 The release identity is product version plus public revision. The bundle contains one public source tree, its public manifest, AGPL and upstream MIT text, and no customer payload. The standalone tool verifies bytes; it does not deploy files, change host settings, or certify skill behavior.
 
-This bundle includes ten core skills and the [optional controller handoff skill](../optional/forge-controller-handoff/SKILL.md) with its [project binding template](../optional/forge-controller-handoff/binding.md). The standalone verifier checks the complete inventory shared by 1.0.0 and 0.5.3 and retains the historical ten-core inventory for 0.5.0–0.5.2 and the nine-core inventory for 0.3.4, 0.3.5 and 0.4.0. See the [release metadata](../release.json) for the product version and public revision. For a historical rebuild, use the tool shipped with that release.
+This bundle includes ten core skills and the [optional controller handoff skill](../optional/forge-controller-handoff/SKILL.md) with its [project binding template](../optional/forge-controller-handoff/binding.md). From 1.1.0, the offline verifier also checks the original UTF-8 bytes of both root entries. The supplied project charter is limited to 2,500 bytes and the public repository root to 31,000 bytes. Apply stricter local limits where specified. The verifier retains the historical inventory rules for older bundles. See the [release metadata](../release.json) for the product version and public revision. For a historical rebuild, use the tool shipped with that release.
 
-本公共源码包收录十项核心技能及[可选主控交接技能](../optional/forge-controller-handoff/SKILL.md)与[项目绑定模板](../optional/forge-controller-handoff/binding.md)。独立验证工具核 1.0.0 与 0.5.3 共用的完整清单，沿用 0.5.0–0.5.2 的十项核心清单及 0.3.4、0.3.5、0.4.0 的九项清单。产品版本和公版修订号见[发行元数据](../release.json)。重建历史包时使用该版随附的工具。
+本公共源码包收录十项核心技能及[可选主控交接技能](../optional/forge-controller-handoff/SKILL.md)与[项目绑定模板](../optional/forge-controller-handoff/binding.md)。离线验证工具从 1.1.0 起核两个根入口的 UTF-8 原字节，随包范本限 2,500 B，公开仓根限 31,000 B，项目更严从严。旧包按历史清单规则核验。产品版本和公版修订号见[发行元数据](../release.json)。重建历史包时使用该版随附的工具。
 
 ## Installation
 

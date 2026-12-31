@@ -4,7 +4,7 @@
 
 # 神机百炼 / skill-forge-public
 
-**Skill Forge 1.0.0 · Infinite**
+**Skill Forge 1.1.0 · Standalone**
 
 **一套用于组织多 Agent 工程协作的纯文本范本、技能集与交接合同。**
 
@@ -32,6 +32,8 @@
 
 神机百炼把多人并行协作里最容易出岔子的环节，整理成了可裁剪的工程总纲、十项按需加载的技能和适配参考。它不是后台调度器，也不是必须全套接入的框架——小项目从一份总纲和一张工单起步，确实需要并行时再逐项加上角色。
 
+Standalone 让执行者在已授权、已隔离的范围内做完工作，把实物与证据交给主控核收。工程负责人可按[隔离工作包指南](docs/AUTONOMOUS-GOVERNANCE.md)裁剪验证、独审和交接。基础流程可用本地工具完成，无需指定宿主或调度器。
+
 ## 这套方法给了你什么
 
 | 常见麻烦 | 提供的起点 |
@@ -51,7 +53,7 @@
 | [`forge-code-review`](skills/forge-code-review/SKILL.md) | 代码审查：从规格与质量证据两轴审查冻结候选和差异 |
 | [`forge-diagnosing-bugs`](skills/forge-diagnosing-bugs/SKILL.md) | 故障诊断：按原始证据分层定位故障，避免盲目重放副作用 |
 | [`forge-domain-modeling`](skills/forge-domain-modeling/SKILL.md) | 领域建模：澄清工程术语、状态与权限边界歧义 |
-| [`forge-work-goal`](skills/forge-work-goal/SKILL.md) | 工作目标设计：从最近 24 小时的已核交付估量阶段目标，约定验收依据，达标后交回用户 |
+| [`forge-work-goal`](skills/forge-work-goal/SKILL.md) | 用一名合格工程师八小时有效工作定义一人天，分列传统人天、日历工期与模型消耗 |
 | [`forge-pm-management`](skills/forge-pm-management/SKILL.md) | PM 初始化：按实际执行通道初始化 PM 并固定接收合同 |
 | [`forge-work-dispatch`](skills/forge-work-dispatch/SKILL.md) | 派工与回收：按真实依赖冻结工单、路由派发并回收实质回执 |
 | [`forge-agent-recovery`](skills/forge-agent-recovery/SKILL.md) | 原生模型服务返回瞬时 429、502 或技能指定的容量提示时，在原实例续接。三类触发共用同一工单最多 3 次的上限。 |

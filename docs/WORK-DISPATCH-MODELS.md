@@ -16,6 +16,14 @@ For new work, business resumption, reassignment, independent review and re-verif
 
 常规新派、业务续接、转派、独审及复验按剩余判断和已有证据分别选型，再考虑复用实例。已定位修复或照既定反例复验按剩余工作走常规。跨系统、任务等级、历史路由及实例身份均不自动升档。
 
+For a narrow fix or unit test, first use an applicable deterministic script. When the work calls for an agent, use a capable routine route from the project table and keep the established effort for the selected route. For priority and T2/T3 reviews, prefer an independent reviewer from another model family in either direction. Check the actual authorization and read-only boundary.
+
+常规窄修与单测先用适用的确定性脚本。确需代理时从项目表选胜任的常规路线，并保留该路线的既定档位。重点及 T2/T3 独审优先双向异构，逐单核审查权限和只读边界。
+
+If a priority or T2 work order requires formal independent review and a different model family is unavailable, pause that review and refer it to the controller. Apply the same stop to T3 changes, formal publication and governance work. These routes may not close with a reviewer from the implementation model family. The sole fallback is a preauthorized unattended overnight routine coding slice outside these and other mandatory gates. If its cross-family channel is unavailable, use a fresh instance of the work order's primary model in an isolated read-only scope. Record `HETEROGENEOUS_FALLBACK` and its cause in both the receipt and the ledger. Permission and policy refusals do not qualify. Rush mode and ordinary alternative routes still follow these gates.
+
+重点或 T2 工单需要正式独审时，异构通道不可用则停该审查并报主控，不自行同构。T3、正式发布及治理单同样停报，禁止同构闭环。仅原工单已有授权预案的无人过夜普通编码切片，在通道不可用且未触上述独审要求或其他硬门禁时，可交与原工单主模型同型号的全新实例隔离只读审查。回执和台账同记 `HETEROGENEOUS_FALLBACK` 及原因，权限和策略拒绝不能回退。赶工或项目普通替代路线均不得越过这些门禁。
+
 When using the heavy route under routine routing, the controller records one line naming the coupled states or hard-to-split algorithm, the consequence of a wrong decision, and why the routine route falls short. The controller reselects when the rationale fails. If a project requires this line, the PM checks its presence, stops the affected order if it is missing and reports once to the controller. The controller assesses the rationale and decides reassignment.
 
 常规选重型路线时，主控用一行写明需联动判断的状态或难拆算法、误判后果及常规路线为何不足。理由不成立时主控重选。项目若要求此行，PM 只核有无，缺行停本单并报主控一次。理由评估及改派由主控裁决。
@@ -36,9 +44,9 @@ Track front-end visual work separately. For other routine assignments, choose by
 
 前端单列，常规非前端按能力匹配。在 GPT 额度池较大、Gemini 池较小的配置中，可用非前端历史派工的 Gemini 占比 **15%–25%** 观察双向偏差：持续偏低时找被忽略的适配工作，持续偏高时核实际额度压力，将适配的新单交回 GPT。按需裁剪观测带，不为比例拆单、追加独审或改派在途任务。
 
-If the project owner enables rush mode, keep eligible basic tasks on DeepSeek V4.1 Flash max where DeepSeek basic execution is enabled. Route all other model execution and formal review to Astra 6.3 xhigh in this configuration. Scripts and PMs keep their usual settings. Choose one reviewer outside the implementation team. A cluster that produced the implementation cannot provide its independent review. A manual handoff for exceptional design or review uses the same evidence and independence rules.
+If the project owner enables rush mode, keep eligible basic tasks on DeepSeek V4.1 Flash max where DeepSeek basic execution is enabled. Route other model execution to Astra 6.3 xhigh. Scripts and PMs keep their usual settings. Select the one formal reviewer separately by risk and the cross-family review gates above. The execution setting confers no review route. A cluster that produced the implementation can only self-check. Manual handoffs use the same evidence and independence rules.
 
-项目作者开启赶工后，已启用 DeepSeek 基础执行的项目，适配的任务继续用 DeepSeek V4.1 Flash max，示例中其余模型执行与正式审查统一用 Astra 6.3 xhigh。脚本和 PM 沿用原配置。每单正式审查由一位实现外审查者负责。已参与实现的集群只能自检。低频高难设计或审查可人工交接，回包按原合同验收。
+项目作者开启赶工后，已启用 DeepSeek 基础执行的项目，适配任务继续用 DeepSeek V4.1 Flash max，其余模型执行用 Astra 6.3 xhigh。脚本和 PM 沿用原配置。按失效后果及上述异构门禁单独选一位正式独审，执行档不传给审查岗。已参与实现的集群只能自检。人工交接沿用同一证据与独立性规则。
 
 ## Reception / 接收
 

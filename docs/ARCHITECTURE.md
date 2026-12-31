@@ -11,4 +11,8 @@ Use three layers: a short project charter, role-specific guidance, and records t
 
 The controller owns scope, integration and acceptance. A PM can coordinate independent work and return substantive results. Give the executor a whole work package: implementation, focused checks, and evidence. Split it only for a real conflict, permission boundary, or need for independently useful work or review. Formal independent review comes from someone who did not implement the candidate. Check the task instance, worktree and shared resources separately.
 
+Continue authorized, isolated work and stop only the affected action when a boundary fails. Keep sign-off and records with the responsible roles. The workflow can run with local tools and no particular host. The [guide for engineering leads](AUTONOMOUS-GOVERNANCE.md) explains how to adapt review and physical checks.
+
+已授权且隔离的工作继续推进，遇到停线条件只停受影响的动作。签收和持久记录归实际责任岗。基础流程不依赖指定宿主。
+
 先读[快速开始](QUICKSTART.md)，按项目规模裁剪职责。能力合同和[权限说明](PERMISSIONS.md)约束配置示例的使用范围；[验收指南](VALIDATION.md)说明静态与实测的区别。
