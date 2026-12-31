@@ -2,6 +2,10 @@
 
 Discover capabilities from the actual installed tool surface. A configured feature or adapter file does not prove its behavior.
 
+This page covers Standalone. For authorized Reloaded adoption, see the [optional runtime contract](../optional/reloaded/RUNTIME.md) for the version-bound integration, event and result handling, and the distinct evidence for OS-enforced and contractual read-only review.
+
+此页适用于 Standalone。获准采用 Reloaded 时，另查[可选运行合同](../optional/reloaded/RUNTIME.md)，按实际版本区分事件、整件结果、OS 强制只读和合同只读证据。
+
 | Capability | Evidence to distinguish |
 | --- | --- |
 | Dispatch | Requested parameters, tool acceptance, self-report and actual routing evidence |

@@ -4,7 +4,7 @@
 
 # 神机百炼 / skill-forge-public
 
-**Skill Forge 1.1.0 · Standalone**
+**Skill Forge 1.2.0 · Reloaded**
 
 **一套用于组织多 Agent 工程协作的纯文本范本、技能集与交接合同。**
 
@@ -33,6 +33,11 @@
 神机百炼把多人并行协作里最容易出岔子的环节，整理成了可裁剪的工程总纲、十项按需加载的技能和适配参考。它不是后台调度器，也不是必须全套接入的框架——小项目从一份总纲和一张工单起步，确实需要并行时再逐项加上角色。
 
 Standalone 让执行者在已授权、已隔离的范围内做完工作，把实物与证据交给主控核收。工程负责人可按[隔离工作包指南](docs/AUTONOMOUS-GOVERNANCE.md)裁剪验证、独审和交接。基础流程可用本地工具完成，无需指定宿主或调度器。
+
+### 选择路线
+
+- **Standalone · L1/L2。** 从[快速开始](docs/QUICKSTART.md)采用核心流程，无需安装、运行或测试 Bridge。
+- **Reloaded · L3/L4。** 从[可选指南](optional/reloaded/README.md)按需采用分槽、接收与放权。依赖 `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`，首验依赖基线仅 **0.2.0**。无人过夜前在项目白天通过[采用门槛](optional/reloaded/SMOKE.md)。
 
 ## 这套方法给了你什么
 
@@ -116,6 +121,7 @@ cd skill-forge-public
 | --- | --- |
 | [`templates/project/`](templates/project/AGENTS.md) | 项目总纲范本、角色细则、管理协议与空白台账模板 |
 | [`skills/`](skills/forge-work-dispatch/SKILL.md) | 十项工程技能及配套参考资料 |
+| [`optional/`](optional/reloaded/README.md) | [可选主控交接技能](optional/forge-controller-handoff/SKILL.md)与 Reloaded 采用文档 |
 | [`examples/`](examples/task.md) | 可逆小任务的合成工单样例 |
 | [`adapters/`](adapters/codex-native/README.md) | 原生 Codex 主路线与可选 OpenCodex 参考 |
 | [`docs/`](docs/QUICKSTART.md) | 快速开始、架构、运行合同、权限、验收、恢复与上游来源 |

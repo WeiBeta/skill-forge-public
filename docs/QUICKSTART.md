@@ -1,5 +1,9 @@
 # Quickstart / 快速开始
 
+Start here for **Standalone**, including L1/L2 and zero-Bridge workflows. For heavy L3/L4 projects that have authorized the optional dependency, choose the [Reloaded adoption guide](../optional/reloaded/README.md) and record the [runtime](../optional/reloaded/RUNTIME.md) and [adoption checks](../optional/reloaded/SMOKE.md) for your host.
+
+**Standalone** 从下列步骤开始，支持 L1/L2 与零 Bridge 依赖。L3/L4 已获准使用可选依赖时走 [Reloaded 采用指南](../optional/reloaded/README.md)，再核实际宿主[运行合同](../optional/reloaded/RUNTIME.md)和[采用门槛](../optional/reloaded/SMOKE.md)。
+
 1. Read the [project charter template](../templates/project/AGENTS.md). In your own project, name the goal, controller, domain authority and existing rules. Use the templates you need; keep existing governance and records intact.
 2. Choose skills using the [installation layout](PACKAGES.md#installation). For a project-local `.agents/skills/` layout, keep references and all four support files under `.agents/`, including both licenses and source records. [Work goal](../skills/forge-work-goal/SKILL.md) links to [work dispatch](../skills/forge-work-dispatch/SKILL.md), which uses [PM management](../skills/forge-pm-management/SKILL.md) for the receiving contract. Check local discovery. Bind actual dispatch, receiving and notification tools and name the recipient before dispatch. A PM role is optional.
 3. Try [a small, reversible task](../examples/task.md) with explicit inputs, write scope, verification and handoff. Name an independent reviewer only when the risk or project contract calls for one.

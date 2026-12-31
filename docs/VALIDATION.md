@@ -12,6 +12,10 @@ Verify the smallest evidence that answers the question. The [public package tool
 
 A sample that proves one combination does not prove another. Keep `NotRun` for work never executed and `Unknown` for an outcome without evidence. Record failed attempts separately, even if a later candidate passes.
 
+Reloaded documents describe the dependency's 0.2.0 release evidence. Source package verification here is offline. Before adopting Reloaded for unattended overnight work, apply the [stateless checks](../optional/reloaded/VALIDATORS.md) and [real daytime trial](../optional/reloaded/SMOKE.md) to your own authorized host and routes. This bundle has not run that trial for you.
+
+Reloaded 运行条款以依赖产品 0.2.0 既有发行实证为锚。此包离线验源码与清单。无人过夜前在获准现场做[无状态检验](../optional/reloaded/VALIDATORS.md)和[白天真单](../optional/reloaded/SMOKE.md)，本次文档发行未执行该试验。
+
 ## Physical checks / 实物检验
 
 Bind evidence to the actual candidate. Where applicable, check changes and protected entries, isolated builds and tests with a negative control, single-writer integration, and changes to a tree designated read-only. Stateless checks return compact JSON with exit 0 for success and 2 for an explicit rejection. An exception or missing evidence cannot pass. The package utility keeps its own exit contract. A size warning does not replace a write-scope decision or a substantive receipt.

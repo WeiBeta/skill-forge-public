@@ -3,7 +3,7 @@ name: forge-work-goal
 description: "设计或接续工程目标时，以一名合格工程师八小时有效工作为一人天，分列传统人天、日历工期与模型消耗，按验收证据推进。"
 license: AGPL-3.0-only
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # 工作目标设计

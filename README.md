@@ -4,7 +4,7 @@
 
 # 神机百炼 / skill-forge-public
 
-**Skill Forge 1.1.0 · Standalone**
+**Skill Forge 1.2.0 · Reloaded**
 
 **Templates, skills, and handoff contracts for running multiple coding agents without losing track of who changed what.**
 
@@ -33,6 +33,11 @@ Two coding agents edit the same area in parallel and step on each other's change
 `skill-forge-public` addresses that failure mode with plain-text engineering rules, ten focused skills, and adapter references. It is not a background scheduler or an orchestration daemon. Start with a short charter and one bounded task; add roles only when parallel work justifies the coordination cost.
 
 Standalone gives the executor room to finish an authorized, isolated work package and gives the controller concrete evidence for acceptance. Use [the guide for engineering leads](docs/AUTONOMOUS-GOVERNANCE.md) to adapt the checks, review and handoff to your project. The core workflow works with local tools and does not require a particular host or dispatcher.
+
+### Choose a path
+
+- **Standalone · L1/L2.** Follow the [quickstart](docs/QUICKSTART.md) for the core workflow. No Bridge runtime, installation or test dependency.
+- **Reloaded · L3/L4.** Adopt the [optional guide](optional/reloaded/README.md) for heavy projects that need slot isolation, controlled receipts and bounded delegation. Requires `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`, with **0.2.0** as the first validated dependency baseline. Run the [daytime adoption gate](optional/reloaded/SMOKE.md) in your project before unattended overnight use.
 
 ## What you get
 
@@ -116,6 +121,7 @@ The package verifier checks the files you received. On your own host, verify tha
 | --- | --- |
 | [`templates/project/`](templates/project/AGENTS.md) | Project charter template, role guides, management protocol, and empty ledgers |
 | [`skills/`](skills/forge-work-dispatch/SKILL.md) | Ten engineering skills and their supporting references |
+| [`optional/`](optional/reloaded/README.md) | [Controller handoff skill](optional/forge-controller-handoff/SKILL.md) and Reloaded adoption documents |
 | [`examples/`](examples/task.md) | Synthetic work-order example for a small, reversible task |
 | [`adapters/`](adapters/codex-native/README.md) | Codex-native route and optional OpenCodex reference |
 | [`docs/`](docs/QUICKSTART.md) | Quickstart, architecture, runtime contract, permissions, validation, recovery, and upstream notes |

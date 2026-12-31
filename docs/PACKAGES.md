@@ -18,6 +18,10 @@ This bundle includes ten core skills and the [optional controller handoff skill]
 
 本公共源码包收录十项核心技能及[可选主控交接技能](../optional/forge-controller-handoff/SKILL.md)与[项目绑定模板](../optional/forge-controller-handoff/binding.md)。离线验证工具从 1.1.0 起核两个根入口的 UTF-8 原字节，随包范本限 2,500 B，公开仓根限 31,000 B，项目更严从严。旧包按历史清单规则核验。产品版本和公版修订号见[发行元数据](../release.json)。重建历史包时使用该版随附的工具。
 
+The schema 1 verifier checks the exact `optional/` inventory for the product version. Before 0.5.3 it is empty, from 0.5.3 through 1.1.x it contains the three controller handoff files, and from 1.2.0 it contains those files plus the five [Reloaded documents](../optional/reloaded/README.md). This is the source bundle inventory. For a Standalone installation, select only the skills and support files you need. The offline verifier needs no Bridge dependency.
+
+schema 1 精确核 `optional/`。0.5.3 前为空，0.5.3 至 1.1.x 只含交接三件，1.2.0 起另含 [Reloaded 五份文档](../optional/reloaded/README.md)。这是源码发行范围。Standalone 可按需裁剪安装，离线核包无需 Bridge。
+
 ## Installation
 
 In a test copy, install each selected directory with all its references under `.agents/skills/`, for example `.agents/skills/forge-work-goal/SKILL.md`. With unchanged links, include `forge-work-dispatch` for work goal and `forge-pm-management` for dispatch. This does not require a PM role. If an existing project contract replaces a dependency, retarget and check each affected reference. Keep [model selection](WORK-DISPATCH-MODELS.md) separate.

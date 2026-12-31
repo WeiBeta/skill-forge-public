@@ -39,6 +39,11 @@ HANDOFF_FILES = {
     f"optional/forge-controller-handoff/{name}"
     for name in ("SKILL.md", "binding.md", "transfer.md")
 }
+RELOADED_FILES = {
+    f"optional/reloaded/{name}.md"
+    for name in ("README", "GOVERNANCE", "RUNTIME", "VALIDATORS", "SMOKE")
+}
+RELOADED_SINCE = (1, 2, 0)
 PROJECT_ROOT_LIMITS = {"AGENTS.md": 31_000, "templates/project/AGENTS.md": 2_500}
 VERSION = re.compile(r"(?:0|[1-9][0-9]{0,8})(?:\.(?:0|[1-9][0-9]{0,8})){2}")
 SHA256 = re.compile(r"[0-9a-f]{64}")
@@ -175,6 +180,20 @@ def read_tree(path, *, ignore_git=False):
     return files
 
 
+def check_optional_inventory(version_parts, files):
+    expected = set()
+    if version_parts >= (0, 5, 3):
+        expected |= HANDOFF_FILES
+    if version_parts >= RELOADED_SINCE:
+        expected |= RELOADED_FILES
+    actual = {
+        path for path in files
+        if unicodedata.normalize("NFKC", path.split("/", 1)[0]).casefold() == "optional"
+    }
+    if actual != expected:
+        raise ValueError("Public optional inventory does not match the product version")
+
+
 def release_identity(files, *, allow_legacy=False):
     if "release.json" not in files:
         raise ValueError("Required public source files are missing")
@@ -188,8 +207,7 @@ def release_identity(files, *, allow_legacy=False):
     core = CORE_SKILLS if legacy_count is None else CORE_SKILLS[:legacy_count]
     required = REQUIRED | {f"skills/forge-{name}/SKILL.md" for name in core}
     version_parts = tuple(map(int, version.split(".")))
-    if version_parts >= (0, 5, 3):
-        required |= HANDOFF_FILES
+    check_optional_inventory(version_parts, files)
     if version_parts >= (1, 1, 0):
         required |= PROJECT_ROOT_LIMITS.keys()
     if not required <= files.keys():

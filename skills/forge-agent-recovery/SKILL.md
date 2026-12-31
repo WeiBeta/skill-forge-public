@@ -3,7 +3,7 @@ name: forge-agent-recovery
 description: "仅处理原生代理模型服务的瞬时 429、502 或指定的 Selected model is at capacity 提示。原生直接父依授权保持原模型、实例、预算和权限，同工单合计最多续接 3 次。业务错误、普通工具失败、明确额度耗尽、拒绝或暂停均停止。"
 license: AGPL-3.0-only
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
 ---
 
 # 原实例有界续接
