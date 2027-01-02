@@ -1,8 +1,8 @@
 # Quickstart / 快速开始
 
-Start here for **Standalone**, including L1/L2 and zero-Bridge workflows. For heavy L3/L4 projects that have authorized the optional dependency, choose the [Reloaded adoption guide](../optional/reloaded/README.md) and record the [runtime](../optional/reloaded/RUNTIME.md) and [adoption checks](../optional/reloaded/SMOKE.md) for your host.
+Start here for **Standalone**, including L1/L2 and toolchains for desktop applications that stay Bridge-free. For heavy L3/L4 projects that have authorized the optional dependency, choose the [Reloaded adoption guide](../optional/reloaded/README.md) and verify the [runtime contract](../optional/reloaded/RUNTIME.md) for your host. The [daytime gate](../optional/reloaded/SMOKE.md) applies only to a downstream multi-slot deployment under its stated conditions.
 
-**Standalone** 从下列步骤开始，支持 L1/L2 与零 Bridge 依赖。L3/L4 已获准使用可选依赖时走 [Reloaded 采用指南](../optional/reloaded/README.md)，再核实际宿主[运行合同](../optional/reloaded/RUNTIME.md)和[采用门槛](../optional/reloaded/SMOKE.md)。
+**Standalone** 从下列步骤开始，适合 L1/L2 和长期零 Bridge 依赖的桌面工具链。L3/L4 已获准使用可选依赖时走 [Reloaded 采用指南](../optional/reloaded/README.md)，再核实际宿主[运行合同](../optional/reloaded/RUNTIME.md)。[白天真单](../optional/reloaded/SMOKE.md)仅适用于符合条件的下游多槽现场。
 
 1. Read the [project charter template](../templates/project/AGENTS.md). In your own project, name the goal, controller, domain authority and existing rules. Use the templates you need; keep existing governance and records intact.
 2. Choose skills using the [installation layout](PACKAGES.md#installation). For a project-local `.agents/skills/` layout, keep references and all four support files under `.agents/`, including both licenses and source records. [Work goal](../skills/forge-work-goal/SKILL.md) links to [work dispatch](../skills/forge-work-dispatch/SKILL.md), which uses [PM management](../skills/forge-pm-management/SKILL.md) for the receiving contract. Check local discovery. Bind actual dispatch, receiving and notification tools and name the recipient before dispatch. A PM role is optional.

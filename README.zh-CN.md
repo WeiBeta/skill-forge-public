@@ -4,7 +4,7 @@
 
 # 神机百炼 / skill-forge-public
 
-**Skill Forge 1.2.0 · Reloaded**
+**Skill Forge 1.2.1 · Reloaded**
 
 **一套用于组织多 Agent 工程协作的纯文本范本、技能集与交接合同。**
 
@@ -36,8 +36,8 @@ Standalone 让执行者在已授权、已隔离的范围内做完工作，把实
 
 ### 选择路线
 
-- **Standalone · L1/L2。** 从[快速开始](docs/QUICKSTART.md)采用核心流程，无需安装、运行或测试 Bridge。
-- **Reloaded · L3/L4。** 从[可选指南](optional/reloaded/README.md)按需采用分槽、接收与放权。依赖 `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`，首验依赖基线仅 **0.2.0**。无人过夜前在项目白天通过[采用门槛](optional/reloaded/SMOKE.md)。
+- **Standalone · L1/L2 与桌面专用工具链。** 从[快速开始](docs/QUICKSTART.md)采用核心流程，安装、运行和测试均零 Bridge 依赖，永久豁免下游白天真单。
+- **Reloaded · L3/L4。** 从[可选指南](optional/reloaded/README.md)按需采用分槽、接收与放权。依赖 `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`，首验基线为 **0.2.0**。[白天真单](optional/reloaded/SMOKE.md)只适用于下游多槽现场首次无人过夜前，或宿主、车道、写权限重大变更使旧证失效后。
 
 ## 这套方法给了你什么
 

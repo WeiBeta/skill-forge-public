@@ -3,7 +3,7 @@ name: forge-controller-handoff
 description: "在本项目主控换席、退役交棒或接任冷启动时，固定原账与权限，导出一次性交接件、只读试接，并经项目授权方批准后交割唯一写权。方案、演练或安装不触发换席。PM 换岗另走本地 PM 技能。"
 license: AGPL-3.0-only
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # 主控交接

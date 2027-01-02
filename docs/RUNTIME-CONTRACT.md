@@ -6,6 +6,10 @@ This page covers Standalone. For authorized Reloaded adoption, see the [optional
 
 此页适用于 Standalone。获准采用 Reloaded 时，另查[可选运行合同](../optional/reloaded/RUNTIME.md)，按实际版本区分事件、整件结果、OS 强制只读和合同只读证据。
 
+For `STOPPED_EXTERNAL_FILTER`, follow the [reception contract](../skills/forge-pm-management/references/reception.md#外部过滤中止). Stop on explicit refusal or when policy scope cannot be ruled out. An already authorized review retry requires objective evidence of unrelated packaging noise and a complete, semantically unchanged review set. Preserve original receipt ownership, the single acknowledgement and the original slice count.
+
+`STOPPED_EXTERNAL_FILTER` 按[接收合同](../skills/forge-pm-management/references/reception.md#外部过滤中止)处理。明确拒绝或无法排除策略边界时停止。原授权内自动复审需客观证实非业务附件噪音，重装后题意和必要证据完整。原收件、单次签收与原切片累计保持。
+
 | Capability | Evidence to distinguish |
 | --- | --- |
 | Dispatch | Requested parameters, tool acceptance, self-report and actual routing evidence |

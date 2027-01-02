@@ -1,6 +1,6 @@
 # Reloaded runtime contract / Reloaded 运行合同
 
-Use `HexaHarbor Agent Bridge >=0.2.0,<0.3.0` only for an authorized optional adoption. The evidence here is the **0.2.0** product's published source, release checks and controlled trials. Check the installed package version, imported version and artifact digest. `serverInfo.version` can be empty. A version in range, release evidence or successful handshake never substitutes for observing the actual downstream host, authorization and lane.
+Use `HexaHarbor Agent Bridge >=0.2.0,<0.3.0` only for an authorized optional adoption. The initial baseline is the **0.2.0** product's published source, release checks and controlled trials. For **0.2.1**, the existing release and local acceptance record cover four loaded routes in that installation. Full workload behavior across routes, unattended operation and recovery still need their own evidence. Check the installed package version, imported version and artifact digest. `serverInfo.version` can be empty. Observe the actual downstream host, authorization and lane.
 
 | Capability | Contract and evidence boundary |
 | --- | --- |
@@ -24,7 +24,7 @@ All five are required. Missing, duplicate, wrong-type or contradictory receipt f
 
 ## 中文要点
 
-- 版本核包元数据、导入版本和制品摘要，`serverInfo.version` 可为空。首验只采 0.2.0 的发行实证。商店版核实际登记包、签章与冷启绑定，升级不换在途。
+- 版本核包元数据、导入版本和制品摘要，`serverInfo.version` 可为空。首验锚 0.2.0。0.2.1 仅注记既有发行及本机四路实载核收，真实业务、无人过夜和恢复仍各自取证。商店版核实际登记包、签章与冷启绑定，升级不换在途。
 - Bridge Home 与 Codex Home 分离。MXC 末层核 `CODEX_HOME` 与 `CODEX_SQLITE_HOME` 同指专用根，升级前先核旧 `deny`。四进程合成强制竞争共享库锁忙 36/48、分库 0/48。强隔离按槽拆 Home 与库，或串行写；该数字不代表真实任务概率。
 - Codex 用 `readonly=true`，拒绝或不可用即停，工作区快照 unavailable 与 OS 权限分别取证。Gemini/AGY 只能经新合同获准使用 `readonly=false`，无 `.git` 一次性冻结副本、内外空写集、宿主前后全目录逐文件计算摘要。前后相等不能排除中途访问、瞬时写入、范围外或网络副作用。要求 OS 强制只读时不降级。
 - 事件等待 1–300 秒，排除表只作用于本次。接收者负责去重台账、预扣、直接父和总截止；宿主超时、静默与总限时分设。长结果按同票结果字节数与摘要连续取页，`has_more=false` 后拼全复核再签。重要回执及时独立保全。

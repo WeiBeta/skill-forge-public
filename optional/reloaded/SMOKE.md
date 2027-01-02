@@ -1,6 +1,8 @@
 # Daytime adoption gate / 白天采用门槛
 
-Before first unattended overnight use, run **one real daytime 30-minute trial** in the downstream project's own authorized environment. Use an isolated real, reversible work package with its production-equivalent launch boundaries. Verify the actual dependency version, owner, routes, OS policies, write sets, receipt budgets and stop conditions before starting. Do not reuse another project's Homes, identities or live work. Apply this gate after changes to the host, lane or policy that invalidate the previous evidence.
+The adopter runs **one real daytime 30-minute trial** only before the first unattended overnight use of a downstream Reloaded multi-slot environment, or when a material change to the host, lane or write permissions invalidates the previous evidence. Standalone, including toolchains for desktop applications, is permanently exempt. Use an isolated real, reversible work package with production-equivalent launch boundaries. Verify the actual dependency version, owner, routes, OS policies, write sets, receipt budgets and stop conditions before starting. Keep the work on the adopter's authorized Homes, identities and work packages.
+
+仅下游 Reloaded 多槽现场首次无人过夜前，或宿主、车道、写权限重大变更使原依据失效时，由采用方做一次 30 分钟白天真单。Standalone（含桌面专用工具链）永久豁免。按采用方授权用真实可回退的隔离单，开工前核版本、实际通道、权限、写集、接收预算和停线。
 
 ## Cross-directory canary / 跨目录验活
 

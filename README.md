@@ -4,7 +4,7 @@
 
 # 神机百炼 / skill-forge-public
 
-**Skill Forge 1.2.0 · Reloaded**
+**Skill Forge 1.2.1 · Reloaded**
 
 **Templates, skills, and handoff contracts for running multiple coding agents without losing track of who changed what.**
 
@@ -36,8 +36,8 @@ Standalone gives the executor room to finish an authorized, isolated work packag
 
 ### Choose a path
 
-- **Standalone · L1/L2.** Follow the [quickstart](docs/QUICKSTART.md) for the core workflow. No Bridge runtime, installation or test dependency.
-- **Reloaded · L3/L4.** Adopt the [optional guide](optional/reloaded/README.md) for heavy projects that need slot isolation, controlled receipts and bounded delegation. Requires `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`, with **0.2.0** as the first validated dependency baseline. Run the [daytime adoption gate](optional/reloaded/SMOKE.md) in your project before unattended overnight use.
+- **Standalone · L1/L2 and toolchains for desktop applications.** Follow the [quickstart](docs/QUICKSTART.md) for the core workflow with zero Bridge installation, runtime or test dependency. The downstream daytime gate never applies to Standalone.
+- **Reloaded · L3/L4.** Adopt the [optional guide](optional/reloaded/README.md) for heavy projects that need slot isolation, controlled receipts and bounded delegation. Requires `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`, with **0.2.0** as the first validated dependency baseline. The [daytime gate](optional/reloaded/SMOKE.md) applies only to downstream multi-slot adoption before first unattended overnight use or after a material host, lane or write-permission change invalidates the evidence.
 
 ## What you get
 

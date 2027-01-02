@@ -12,6 +12,10 @@ L3 保留一位主控，可按需增设协调，无须套多槽 DM。L4 按波�
 
 DM 自处的 3–5 轮算在原切片 `k/8` 内，更严从严。换人、换模、拆票、服务恢复均不重置。首交、本地纠偏和原样重交不另计，实质退修后再交约定验收才计轮。接收预算与服务恢复预算分设。到限或不收敛将单槽记为 `HELD`，保留候选、实际副作用、累计预算和具名断点。独立槽在原合同内继续。跨域、改道、整体验收与发布由主控决断。
 
+Keep external filter stops local to the affected slice. Preserve the original receiving parent and acknowledgement, and use the [three-case reception contract](../../skills/forge-pm-management/references/reception.md#外部过滤中止) to decide whether an already authorized, evidence-backed review retry is available. Keep the cold archive out of forwarded summaries. Two consecutive stops on a standing seat isolate that seat for an individually approved replacement.
+
+外部过滤中止只影响相关切片，保留原父收件及单次签收。按[接收合同三层条件](../../skills/forge-pm-management/references/reception.md#外部过滤中止)判定原授权内的复审资格，冷档不回灌。常驻席连续两次中止时隔离该席并提请单席冷替。
+
 ## Physical stop lines / 三条物理红线
 
 1. **Required foundation fails.** Stop dependent work when the tool, known input, isolation, required review or acceptance gate cannot run. Record the failure and continue independently authorized work.

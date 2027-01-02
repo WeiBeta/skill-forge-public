@@ -22,6 +22,10 @@ The schema 1 verifier checks the exact `optional/` inventory for the product ver
 
 schema 1 精确核 `optional/`。0.5.3 前为空，0.5.3 至 1.1.x 只含交接三件，1.2.0 起另含 [Reloaded 五份文档](../optional/reloaded/README.md)。这是源码发行范围。Standalone 可按需裁剪安装，离线核包无需 Bridge。
 
+Version 1.2.1 keeps the same manifest schema and optional file set. The source package records the downstream multi-slot [daytime gate](../optional/reloaded/SMOKE.md) as `NotRun`. Standalone installations remain exempt.
+
+1.2.1 保持清单 schema 与可选文件集。源包的[下游多槽白天真单](../optional/reloaded/SMOKE.md)记 `NotRun`，Standalone 安装永久豁免。
+
 ## Installation
 
 In a test copy, install each selected directory with all its references under `.agents/skills/`, for example `.agents/skills/forge-work-goal/SKILL.md`. With unchanged links, include `forge-work-dispatch` for work goal and `forge-pm-management` for dispatch. This does not require a PM role. If an existing project contract replaces a dependency, retarget and check each affected reference. Keep [model selection](WORK-DISPATCH-MODELS.md) separate.

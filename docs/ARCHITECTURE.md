@@ -2,9 +2,9 @@
 
 Use three layers: a short project charter, role-specific guidance, and records tied to the work. Start with [one bounded task](../examples/task.md); add roles and coordination only when work can be isolated.
 
-**Standalone** supports L1/L2 and workflows that need zero Bridge installation, runtime or test dependency. The [optional Reloaded guide](../optional/reloaded/README.md) adds L3/L4 adoption contracts. Its dependency is `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`, with only 0.2.0 as the initial validated baseline. The documents need no skill registration.
+**Standalone** supports L1/L2 and remains the long-term path for toolchains for desktop applications, with zero Bridge installation, runtime or test dependency. The [optional Reloaded guide](../optional/reloaded/README.md) adds L3/L4 adoption contracts. Its dependency is `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`, with 0.2.0 as the initial validated baseline. The documents need no skill registration.
 
-**Standalone** 可独立用于 L1/L2 或零 Bridge 依赖的项目。[可选 Reloaded 文档](../optional/reloaded/README.md)提供 L3/L4 合同，仅其采用需要 `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`，首验基线是 0.2.0。无需注册额外技能。
+**Standalone** 可独立用于 L1/L2，也是桌面专用工具链的长期路线，安装、运行、测试均零 Bridge 依赖。[可选 Reloaded 文档](../optional/reloaded/README.md)提供 L3/L4 合同，仅其采用需要 `HexaHarbor Agent Bridge >=0.2.0,<0.3.0`，首验基线是 0.2.0。无需注册额外技能。
 
 | Layer | Responsibility | Entry |
 | --- | --- | --- |
